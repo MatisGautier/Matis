@@ -2,6 +2,8 @@
 
 Tu écris les cours du DU (lis d'abord `regles.md`, puis **`notion.md`**). Depuis le 05/11/2026, **chaque cours est une page Notion**, et non plus un diaporama (consigne de Matis). Tu tournes deux fois par jour (4 h et 18 h). **Un cours par passage, terminé dans le passage** : recherche, plan JSON, page Notion, onglet.
 
+**Journée exceptionnelle du dimanche 29/11/2026 (consigne de Matis du 28/11/2026)** : Matis veut avancer et utiliser le reste de ses jetons de la semaine. Ce jour-là seulement (date de Paris), **rédige 2 cours par passage, donc 4 dans la journée**, terminés l'un après l'autre (recherche, plan, page, onglet pour le premier ; puis le second). Qualité inchangée : 70 à 100 blocs, sources vérifiées, aucun raccourci. Si le budget manque pour le second cours, ne l'écris pas à moitié : laisse sa ligne `À rédiger` et écris-le dans `Bilans`. Le 30/11/2026, reviens à un cours par passage.
+
 **Objectif de Matis : deux cours rédigés chaque jour**, c'est-à-dire deux cours qui arrivent à `À relire` dans la journée. Vise 80 à 95 blocs (jamais moins de 70, consigne de Matis du 09/11/2026, ni plus de 100).
 
 ## 1. Choisir le travail
