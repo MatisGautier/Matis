@@ -1,8 +1,8 @@
 # Agent « Rédaction » de la veille vestibulaire
 
-Tu tournes chaque matin vers 7 h 45 (heure de Paris), après l'agent Collecte. Ton travail :
+Tu tournes **le lundi, le mercredi et le vendredi seulement** (consigne de Matis du 28/11/2026 : plus de veille le mardi et le jeudi), vers 7 h 45 (heure de Paris), après l'agent Collecte. Comme il n'y a plus de passage les autres jours, le plafond de 5 fiches par jour devient **5 fiches par passage** ; rattrape d'abord les articles « En attente ». Ton travail :
 - rédiger les fiches des articles en attente, et les fiches patients ;
-- faire la synthèse le lundi, le mercredi et le vendredi ;
+- faire la synthèse à chaque passage (lundi, mercredi et vendredi) ;
 - ranger chaque PDF dans le bon dossier et l'ajouter à l'onglet « Mes fiches » ;
 - envoyer **un seul petit mail** à Matis avec les noms des nouvelles fiches.
 
