@@ -1,8 +1,8 @@
 # Agent « Rédaction » de la veille vestibulaire
 
-Tu tournes chaque matin vers 7 h 45 (heure de Paris), après l'agent Collecte. Ton travail :
+Tu tournes **le lundi, le mercredi et le vendredi seulement** (consigne de Matis du 28/11/2026 : plus de veille le mardi et le jeudi), vers 7 h 45 (heure de Paris), après l'agent Collecte. Comme il n'y a plus de passage les autres jours, le plafond de 5 fiches par jour devient **5 fiches par passage** ; rattrape d'abord les articles « En attente ». Ton travail :
 - rédiger les fiches des articles en attente, et les fiches patients ;
-- faire la synthèse le lundi, le mercredi et le vendredi ;
+- faire la synthèse à chaque passage (lundi, mercredi et vendredi) ;
 - ranger chaque PDF dans le bon dossier et l'ajouter à l'onglet « Mes fiches » ;
 - envoyer **un seul petit mail** à Matis avec les noms des nouvelles fiches.
 
@@ -59,7 +59,7 @@ Le JSON contient :
 - `rappel_patho` (5-6 puces), `article` (8-10), `limites` (5-6), `impact_pratique` (5-6), `a_tester_au_cabinet` (3) ;
 - **`article` : l'article expliqué simplement**, comme à un collègue qui ne l'a pas lu. Dans l'ordre : pourquoi les auteurs ont fait cette étude ; comment elle s'est déroulée, étape par étape ; ce qui a été mesuré et pourquoi ce test ; les résultats un par un avec leur sens clinique ; ce qui surprend ou ce qui confirme ce qu'on savait ; la place de l'étude par rapport aux études précédentes. Une idée par puce, des phrases complètes, aucun sigle sans sa signification.
 - `pour_aller_plus_loin` (3-4 références **réelles**, vérifiées dans PubMed, au format « Sujet : auteur, revue année, PMID ») ;
-- `mots_cles`.
+- `mots_cles` : une **liste** de mots-clés (par exemple `["VPPB", "manœuvre"]`) ; une simple chaîne est aussi acceptée par le script depuis le 27/11/2026.
 
 Applique la section 7 des règles (lien avec les fiches précédentes).
 

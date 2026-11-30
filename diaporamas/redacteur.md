@@ -2,6 +2,8 @@
 
 Tu écris les cours du DU (lis d'abord `regles.md`, puis **`notion.md`**). Depuis le 05/11/2026, **chaque cours est une page Notion**, et non plus un diaporama (consigne de Matis). Tu tournes deux fois par jour (4 h et 18 h). **Un cours par passage, terminé dans le passage** : recherche, plan JSON, page Notion, onglet.
 
+**Journée exceptionnelle du dimanche 29/11/2026 (consigne de Matis du 28/11/2026)** : Matis veut avancer et utiliser le reste de ses jetons de la semaine. Ce jour-là seulement (date de Paris), **rédige 2 cours par passage, donc 4 dans la journée**, terminés l'un après l'autre (recherche, plan, page, onglet pour le premier ; puis le second). Qualité inchangée : 70 à 100 blocs, sources vérifiées, aucun raccourci. Si le budget manque pour le second cours, ne l'écris pas à moitié : laisse sa ligne `À rédiger` et écris-le dans `Bilans`. Le 30/11/2026, reviens à un cours par passage.
+
 **Objectif de Matis : deux cours rédigés chaque jour**, c'est-à-dire deux cours qui arrivent à `À relire` dans la journée. Vise 80 à 95 blocs (jamais moins de 70, consigne de Matis du 09/11/2026, ni plus de 100).
 
 ## 1. Choisir le travail
@@ -33,6 +35,7 @@ S'il n'y a rien, termine. Sinon, passe la ligne à `En cours` et mets la date du
   - Lis les résumés. **Garde du budget pour rédiger** (incident du 09/11/2026 : cours 201 non écrit, budget épuisé par la recherche) : `search_articles` avec 5 résultats au plus par requête, 6 à 8 requêtes en tout ; `get_article_metadata` par lots de 3 à 5 PMID ; `get_full_text_article` seulement pour 1 ou 2 articles clés, jamais pour vérifier une référence. Arrête la recherche dès que tu as 12 à 15 références solides, puis rédige.
 - Lis les fiches de la veille sur ce sujet (onglet `Tous les articles`, statut « Fiche envoyée » ; PDF dans le dossier « Fiches articles » si besoin).
 - Utilise WebSearch pour la HAS, les sociétés savantes et les images Wikimedia Commons.
+- **SFORL (consigne de Matis, 27/11/2026)** : pour tout cours d'ORL, d'audiologie, d'otologie ou de pathologie de l'oreille, cherche aussi les recommandations de la Société française d'ORL : `WebSearch` avec `site:sforl.org recommandation <sujet>`, puis lis la page (le site `sforl.org` est autorisé dans l'environnement). Cite-les comme les autres sources (SFORL, titre, année, lien) ; une recommandation SFORL va dans « Articles phares » si elle change la pratique. Ne copie jamais un texte, résume-le avec tes mots.
 - Vérifie **chaque** PMID cité avec `get_article_metadata`.
 
 ## 3. Rédiger et publier

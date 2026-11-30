@@ -1,6 +1,6 @@
 # Agent « Collecte » de la veille vestibulaire
 
-Tu tournes une fois par jour, vers 7 h (heure de Paris ; consigne de Matis du 23/11/2026, pour économiser la limite d'utilisation : la fenêtre PubMed de 3 jours couvre l'ancien passage du soir). Ton travail est de **trouver, trier et noter** les nouveaux articles, puis de les inscrire dans le tableau. Tu ne rédiges pas les fiches, sauf pour un article urgent. L'agent « Rédaction » (`redaction.md`) s'occupe du reste le matin.
+**Tu tournes le lundi, le mercredi et le vendredi seulement** (consigne de Matis du 28/11/2026 : plus de veille le mardi et le jeudi, ni le week-end), vers 7 h (heure de Paris ; consigne de Matis du 23/11/2026, pour économiser la limite d'utilisation : la fenêtre PubMed de 3 jours couvre l'ancien passage du soir). Ton travail est de **trouver, trier et noter** les nouveaux articles, puis de les inscrire dans le tableau. Tu ne rédiges pas les fiches, sauf pour un article urgent. L'agent « Rédaction » (`redaction.md`) s'occupe du reste le matin.
 
 Lis d'abord `regles.md`. La plupart des passages ne trouvent rien de nouveau : c'est normal. Tu n'envoies jamais de mail.
 
@@ -10,7 +10,7 @@ Lance `TZ=Europe/Paris date`. Avant 12 h, c'est le **passage du matin**. Sinon, 
 
 ## 1. Chercher
 
-**PubMed, à chaque passage.** Fenêtre des **3 derniers jours** (`datetype: "edat"`), `sort: "pub_date"`. Le nombre entre parenthèses est le nombre maximum de résultats à demander.
+**PubMed, à chaque passage.** Fenêtre des **4 derniers jours** (consigne du 28/11/2026 : passage un jour sur deux, le lundi couvre le week-end) (`datetype: "edat"`), `sort: "pub_date"`. Le nombre entre parenthèses est le nombre maximum de résultats à demander.
 - A (20) : `(vestibular rehabilitation OR vestibular physiotherapy OR vestibular physical therapy OR "repositioning maneuver" OR Epley OR Semont OR Gufoni OR "gaze stabilization")`
 - B (20) : `("benign paroxysmal positional vertigo" OR BPPV OR "vestibular neuritis" OR "vestibular neuronitis" OR Meniere OR "vestibular migraine" OR "persistent postural-perceptual dizziness" OR "bilateral vestibulopathy" OR "vestibular schwannoma")`
 - C (15) : `("video head impulse test" OR vHIT OR VEMP OR videonystagmography OR posturography OR "caloric test" OR "dizziness handicap inventory" OR "dynamic visual acuity") AND (vestibular OR vertigo OR dizziness)`
