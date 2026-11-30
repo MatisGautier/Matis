@@ -11,7 +11,7 @@ Dans la ligne « Sources » d'un bloc : `SFORL 2023, recommandation n° X (grade
 ## Règles d'usage
 
 1. Cite le numéro de la recommandation et son grade (A = preuve établie, B = présomption scientifique, C = faible niveau de preuve, accord professionnel = avis d'experts). Ne présente jamais un accord professionnel comme une preuve.
-2. Résume avec tes mots, n'en copie aucun passage. Ne reprends pas les tableaux ni les figures du document.
+2. **Le TEXTE du cours doit contenir le contenu de la recommandation** (consigne de Matis du 30/11/2026 : « c'est surtout le texte »), pas seulement sa citation : voir le résumé des 38 recommandations plus bas. Résume avec tes mots, n'en copie aucun passage. Ne reprends pas les tableaux ni les figures du document.
 3. Le document a 274 pages et 38 recommandations ; lis la ou les recommandations utiles à ton cours (le PDF est téléchargeable avec `curl` : le site `sforl.org` est autorisé dans l'environnement), pas tout le document. L'argumentaire de chaque recommandation donne les études sources : vérifie dans PubMed tout PMID que tu reprends.
 4. Quand une étude plus récente contredit ou précise la recommandation, dis-le : la recommandation date de 2023.
 
@@ -45,3 +45,46 @@ Dans la ligne « Sources » d'un bloc : `SFORL 2023, recommandation n° X (grade
 | Personne âgée, chutes, presbyvestibulie | n° 36 |
 | Mal des transports | n° 37 |
 | Enfant | n° 38 |
+
+## Le contenu des 38 recommandations (résumé de Matis et de son assistante, à intégrer dans le TEXTE des cours)
+
+Consigne de Matis du 30/11/2026 : ce qui compte surtout, c'est le **contenu**. Ne te contente pas de citer le numéro : **écris dans le cours ce que la recommandation dit** (ce qui est recommandé, déconseillé, pour qui, à quel moment), avec son grade, dans un bloc dédié ou dans les puces du bloc concerné. Résumé fidèle, avec tes mots. Pour les détails (durées, protocoles, études), lis la recommandation correspondante dans le PDF.
+
+1. **Fauteuil rotatoire** : recommandé dans le déficit unilatéral aigu (B) et chronique mal compensé (C), rotation du côté du déficit (C). Rééducation la plus précoce possible dans l'hypofonction unilatérale aiguë (B). Syndrome pressionnel (Ménière) : données trop pauvres pour recommander.
+2. **Optocinétique** : indiquée dans les déficits vestibulaires et les sensations vertigineuses induites par la vision (B).
+3. **Stabilisation du regard** : recommandée si déficit du RVO ou de l'AVD (B), précocement dans le déficit aigu (B). Poursuite et saccades **isolées, sans mouvement de tête** : déconseillées (B).
+4. **Posturographie** : pas pour le diagnostic étiologique ; utile seulement pour comparer le patient à lui-même (accord professionnel).
+5. **Réentraînement à l'effort** et maintien d'une activité physique : recommandés avec la rééducation (C).
+6. **Rachis cervical** : kinésithérapie active recommandée chez le patient cervicalgique vertigineux instable (B), après diagnostic étiologique ; complémentaire de la rééducation vestibulaire.
+7. **Kinésithérapie maxillo-faciale** : non recommandée chez le patient vertigineux (accord professionnel).
+8. **Réalité virtuelle** : pas sans bilan vestibulaire préalable ; en complément de la rééducation conventionnelle (B), pas supérieure à elle (B) ; contre-indiquée en cas d'épilepsie photosensible (B) ou de cybermalaise durable.
+9. **Tests cliniques d'équilibre** : peu sensibles pris isolément (B) ; leur association améliore sensibilité et spécificité, surtout dans l'atteinte bilatérale (B) ; au moins un test fonctionnel (accord professionnel) ; la plupart sont reproductibles et valides (B).
+10. **Instruments** : nystagmus spontané sous vidéo et dans le noir = bon indicateur de compensation (B) ; vHIT recommandé pour suivre la rééducation et repérer les saccades de substitution (B) ; tests cinétiques au fauteuil instrumentés pour la symétrie (B) ; mesures d'AVD trop hétérogènes pour trancher.
+11. **Auto-questionnaires** : recommandés pour les symptômes et la qualité de vie (B) ; le choix dépend du paramètre à mesurer.
+12. **VPPB** : vidéonystagmoscopie à l'examen (accord) ; critères de la Bárány (A) ; chercher les drapeaux rouges avant les manœuvres (accord) ; canal postérieur : Epley ou Sémont (A) ; canal horizontal géotropique : Gufoni, position prolongée côté sain ou barbecue (B) ; pas de consensus pour les formes agéotropiques et antérieures.
+13. **Névrite vestibulaire** : rééducation la plus précoce possible (A) ; privilégier l'adaptation sur l'habituation, programme individualisé, pas de stabilisation du regard sans mouvement de tête (B).
+14. **Patient « stabilisé »** : plus de crise rotatoire mais déséquilibre persistant ; délai à préciser (environ 3 mois dans la littérature).
+15. **Migraine vestibulaire** : rééducation recommandée si symptômes chroniques (B) ; améliore aussi les céphalées (C).
+16. **Paroxysmie vestibulaire** : rééducation si déficit associé, syndrome irritatif ou dépendance visuelle (accord).
+17. **Origine vasculaire** : pas de recommandation de rééducation (accord).
+18. **VPPB post-traumatique** : souvent multicanalaire ou bilatéral ; hiérarchiser les manœuvres (accord).
+19. **Déficit aigu post-traumatique** : rééducation en l'absence de compensation spontanée (accord).
+20. **Après exérèse chirurgicale (schwannome…)** : rééducation avec biofeedback visuel (B), la plus précoce possible (accord) ; aussi en surveillance ou avant tout traitement si déficit non compensé (C).
+21. **Déficit bilatéral** : rééducation (A) ; pas de saccades/poursuite sans mouvement de tête (A) ; adaptation incrémentale du RVO possible (C) ; optocinétique dynamique (A) ; feedback sensoriel possible (A).
+22. **PPPD** : rééducation avec prise en charge psychique (souvent anxieuse) (A) et pharmacologique ; ajustement constant à l'hypersensibilité.
+23. **Suspicion d'insuffisance vertébro-basilaire** : drapeau rouge, réorienter vers le prescripteur (C).
+24. **Vertiges orthostatiques** : pas de rééducation vestibulaire spécifique, conseils d'hygiène de vie (C).
+25. **Troubles otolithiques post-traumatiques** : rééducation après bilan adapté (B).
+26. **Commotion cérébrale** : rééducation précoce (< 30 jours) adaptée (B), sur évaluation multimodale (B).
+27. **Déficit postopératoire** : rééducation vestibulaire (C).
+28. **Vertige cervical** : kinésithérapie active du rachis (B), sans rééducation vestibulaire spécifique.
+29. **Orthoptie** : adresser si trouble oculomoteur identifié et symptômes réduits à la fermeture des yeux ; examen ophtalmologique ou orthoptique si céphalées (accord).
+30. **Médicaments vestibulotoxiques ou neurotoxiques** (cancer, infection grave) : continuer le traitement de la maladie causale, adapter si possible les toxiques, chercher l'étiologie (accord).
+31. **Presbyvestibulie aggravée par les séquelles médicamenteuses** : rééducation adaptée (accord).
+32. **Neurosédatifs pendant la rééducation** : adapter la durée (accord).
+33. **Amiodarone** : si l'équilibre s'aggrave malgré une rééducation bien menée, revoir le diagnostic et discuter l'impact du médicament (accord).
+34. **Après une grande crise avec vomissements** : terminer les antiémétiques et anti-vertigineux sédatifs avant de débuter la rééducation (accord).
+35. **Vertiges centraux** : enquête étiologique prioritaire ; rééducation multisensorielle et motrice adaptée aux autres atteintes (accord).
+36. **Personne âgée** : évaluer le risque de chute (A) ; chercher systématiquement un VPPB (B).
+37. **Mal des transports invalidant** : rééducation vestibulaire (B).
+38. **Enfant** : rééducation adaptée à l'âge si troubles fonctionnels ou vertiges (B) ; après traumatisme crânien avec vertiges persistants (B) ; pas d'optocinétique ni de réalité virtuelle chez l'enfant et le jeune adolescent (accord).
