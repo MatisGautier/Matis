@@ -138,6 +138,8 @@ Chaque cours donne aussi des **ressources prêtes à l'emploi** quand le sujet s
 
 ## 5. Sources : ABSOLUMENT TOUT est sourcé
 
+**Référence incontournable (consigne de Matis, 30/11/2026)** : la recommandation de pratique clinique SFORL 2023 « Place de la rééducation dans la prise en charge des vertiges d'origine vestibulaire » doit figurer dans la plupart des cours de rééducation, de bilan, de pathologie et de population particulière. Lis `reference_sforl_2023.md` (forme de la citation, grades, tableau « quelle recommandation dans quel cours ») et cite la ou les recommandations utiles à ton cours.
+
 - **Chaque bloc**, sans exception (vocabulaire, schémas, corrigé, essentiel…), a un champ `sources` non vide. Seules exceptions : le bloc de titre, le plan et les blocs de section.
 - Format court sur le bloc : « Auteur et al., Revue année, PMID … » ; « HAS 2017 » ; « Bárány Society, J Vestib Res 2022, PMID … » ; ouvrage : « Auteur, Titre, éditeur, édition, année, chapitre ».
 - **Chaque PMID est vérifié** avec `get_article_metadata` : titre, premier auteur et année doivent concorder.
