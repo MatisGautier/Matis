@@ -1,0 +1,45 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<style>
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:297mm;height:210mm;font-family:"DejaVu Sans",Arial,sans-serif;color:#0f2a44;background:#fff}
+.page{width:297mm;height:210mm;padding:10mm 14mm;display:flex;flex-direction:column;justify-content:space-between;border:3mm solid #1d5fa8}
+.top{display:flex;justify-content:space-between;align-items:center}
+.day{background:#1d5fa8;color:#fff;font-weight:700;font-size:20pt;padding:2mm 7mm;border-radius:3mm;letter-spacing:1px}
+.status{display:flex;align-items:center;gap:4mm;background:#c0392b;color:#fff;font-weight:700;font-size:24pt;padding:2mm 8mm;border-radius:3mm}
+.dot{width:6mm;height:6mm;border-radius:50%;background:#fff}
+h1{font-size:66pt;text-align:center;margin-top:0;letter-spacing:2px}
+.spec{text-align:center;font-size:28pt;font-weight:700;color:#1d5fa8;margin-top:1mm}
+.spec span{border-bottom:1.2mm solid #1d5fa8}
+.wait{display:flex;align-items:center;gap:8mm;background:#eaf2fb;border-radius:4mm;padding:5mm 8mm}
+.wait p{font-size:30pt;font-weight:700;line-height:1.15}
+.docs{display:flex;align-items:center;justify-content:center;gap:10mm;border:0.8mm dashed #1d5fa8;border-radius:4mm;padding:4mm}
+.docs p{font-size:26pt;font-weight:700}
+.item{display:flex;flex-direction:column;align-items:center;gap:2mm;font-size:17pt;font-weight:700}
+</style></head><body><div class="page">
+<div class="top">
+  <div class="day">MERCREDI</div>
+  <div class="status"><div class="dot"></div>EN CONSULTATION</div>
+</div>
+<h1>Monsieur GAUTIER</h1>
+<div class="spec"><span>Rééducation vestibulaire uniquement</span></div>
+
+<div class="wait">
+  <svg width="60mm" height="34mm" viewBox="0 0 180 100"><path d="M10 50 L60 8 L60 32 L170 32 L170 68 L60 68 L60 92 Z" fill="#1d5fa8"/></svg>
+  <svg width="26mm" height="30mm" viewBox="0 0 100 115"><g fill="#0f2a44"><rect x="20" y="4" width="60" height="52" rx="8"/><rect x="12" y="60" width="76" height="16" rx="5"/><rect x="18" y="74" width="10" height="38" rx="3"/><rect x="72" y="74" width="10" height="38" rx="3"/></g></svg>
+  <p>Merci d'attendre<br>dans la salle d'attente</p>
+</div>
+
+<div class="docs">
+  <p>Merci de préparer :</p>
+  <div class="item">
+    <svg width="58mm" height="37mm" viewBox="0 0 170 108"><rect x="2" y="2" width="166" height="104" rx="10" fill="#2e9e5b"/><rect x="2" y="70" width="166" height="14" fill="#fff" opacity=".35"/><rect x="18" y="26" width="34" height="26" rx="4" fill="#e8c55a" stroke="#a8862a" stroke-width="2"/><path d="M18 39h34M35 26v26" stroke="#a8862a" stroke-width="2"/><text x="66" y="40" font-size="17" font-weight="700" fill="#fff" font-family="DejaVu Sans">carte</text><text x="66" y="60" font-size="17" font-weight="700" fill="#fff" font-family="DejaVu Sans">Vitale</text></svg>
+    Carte Vitale
+  </div>
+  <svg width="12mm" height="12mm" viewBox="0 0 40 40"><path d="M20 6v28M6 20h28" stroke="#0f2a44" stroke-width="6" stroke-linecap="round"/></svg>
+  <div class="item">
+    <svg width="32mm" height="42mm" viewBox="0 0 80 104"><path d="M4 4h52l20 20v76H4z" fill="#fff" stroke="#0f2a44" stroke-width="4"/><path d="M56 4v20h20" fill="none" stroke="#0f2a44" stroke-width="4"/><text x="12" y="44" font-size="26" font-weight="700" fill="#c0392b" font-family="DejaVu Sans">Rx</text><path d="M14 60h52M14 72h52M14 84h36" stroke="#7a8b9c" stroke-width="4"/></svg>
+    Ordonnance
+  </div>
+</div>
+</div></body></html>
