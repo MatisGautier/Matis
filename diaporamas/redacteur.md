@@ -12,7 +12,7 @@ Lis `Diaporamas!A:N` et prends **une** ligne, dans cet ordre de priorité :
 1. `En cours` (un passage précédent a échoué) : termine-le d'abord ; s'il a un plan sur Drive mais pas de page Notion, génère et publie la page (`notion.md`, sections 2 et 3) ;
 2. `À corriger` : remarques du relecteur en K ;
 3. `À mettre à jour` : articles à intégrer en E (il n'y en aura qu'une fois tout le DU terminé : les lignes « À intégrer plus tard » ne sont pas à traiter) ;
-4. `À rédiger` : d'abord celles dont la consigne (E) commence par « Priorité Matis », dans l'ordre où le chef les a listées ; sinon celle de plus petit ordre (A).
+4. `À rédiger` : d'abord celles dont la consigne (E) commence par « Priorité Matis », dans l'ordre où le chef les a listées ; sinon, **dans l'ordre des modules** (consigne de Matis du 01/12/2026) : la ligne du plus petit module (colonne M, de M00 à M12) puis de plus petit ordre (A, décimales comprises), sans passer au module suivant tant qu'il reste dans le module courant une ligne `À rédiger` ou `En cours`.
 
 **Rythme voulu par Matis : deux cours rédigés par jour.** Les priorités 1 à 3 passent avant, mais **ne doivent pas t'empêcher de rédiger le cours du passage** : traite une correction courte, puis prends quand même une nouvelle ligne `À rédiger`. Un seul nouveau cours par passage.
 
