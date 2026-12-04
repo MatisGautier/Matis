@@ -18,7 +18,7 @@ Lis `Diaporamas!A:N` et prends **une** ligne, dans cet ordre de priorité :
 3. `À mettre à jour` : articles à intégrer en E (il n'y en aura qu'une fois tout le DU terminé : les lignes « À intégrer plus tard » ne sont pas à traiter) ;
 4. `À rédiger` : d'abord celles dont la consigne (E) commence par « Priorité Matis », dans l'ordre où le chef les a listées ; sinon, **dans l'ordre des modules** (consigne de Matis du 01/12/2026) : la ligne du plus petit module (colonne M, de M00 à M12) puis de plus petit ordre (A, décimales comprises), sans passer au module suivant tant qu'il reste dans le module courant une ligne `À rédiger` ou `En cours`.
 
-**Rythme voulu par Matis : deux cours rédigés par jour.** Les priorités 1 à 3 passent avant, mais **ne doivent pas t'empêcher de rédiger le cours du passage** : traite une correction courte, puis prends quand même une nouvelle ligne `À rédiger`. Un seul nouveau cours par passage.
+**Rythme voulu par Matis : celui du « Rythme d'essai » ci-dessus (3 cours par jour, 1 par passage ; 4 par jour les 05 et 06/12/2026) — harmonisé par Mage le 04/12/2026.** Les priorités 1 à 3 passent avant, mais **ne doivent pas t'empêcher de rédiger le cours du passage** : traite une correction courte, puis prends quand même une nouvelle ligne `À rédiger`. Un seul nouveau cours par passage.
 
 **Corrections en retard (règle de Mage du 11/11/2026)** : s'il y a **2 lignes `À corriger` ou plus**, le passage de **4 h** est consacré aux corrections : traite les 2 plus anciennes en entier (visuels, figures PMC, plan JSON régénéré depuis la page et enregistré sur Drive), sans nouveau cours. Le passage de 18 h rédige le nouveau cours comme d'habitude.
 
