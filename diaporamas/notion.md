@@ -44,7 +44,7 @@ Le rouge ne sert qu'aux articles phares. Pas de titre en tête du contenu : le t
 ## 4. Taille et rythme
 
 - Un cours = une page, de 70 à 100 blocs (entrées du plan), jamais plus : au-delà, partie 2 (`regles.md`, section 4).
-- **Rythme d'essai depuis le 02/12/2026 : trois cours par jour** (2 au passage de 4 h, 1 à celui de 18 h ; voir `redacteur.md`), au lieu de deux (un par passage de 4 h et 18 h). Sans diapos à construire, **un cours se termine dans le passage** : recherche, plan, page, onglet. Pas de cours `En cours` d'un passage à l'autre, sauf échec signalé dans `Bilans`.
+- **Rythme d'essai depuis le 02/12/2026 : trois cours par jour**, un par passage du Rédacteur (4 h, 12 h et 18 h ; voir `redacteur.md`), au lieu de deux.
 
 ## 5. Contrôle de la page
 
