@@ -10,10 +10,13 @@ import json
 from datetime import date
 
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.platypus import BaseDocTemplate, Frame, FrameBreak, PageTemplate, Paragraph, Spacer
 
 from generer_annuaire import (BLEU, GLOSSAIRE, ICI, VILLES, bloc, st_dep, st_glo, st_sous, st_titre, st_txt)
+
+st_sousdep = ParagraphStyle("sousdep", parent=st_dep, fontSize=10.5, leading=13, spaceBefore=4, spaceAfter=3)
 
 RAYON = ICI / "praticiens_rayon_argenteuil.json"
 TOUS = ICI / "praticiens_sffrv_92_78_95.json"
@@ -66,10 +69,15 @@ def main() -> None:
     doc.addPageTemplates([PageTemplate(id="p", frames=cadres, onPage=decor)])
 
     h = [Paragraph(f"À MOINS DE {rayon} KM DU CH D'ARGENTEUIL", st_dep),
-         Paragraph("<font size='8' color='#555555'>92 · 95, du plus proche au plus éloigné</font>", st_txt),
-         Spacer(1, 5)]
-    h += [bloc(p, note=f"<font color='#1F3A5F'>≈ {km(p['distance_km'])} km de l'hôpital</font>")
-          for p in sorted(r["praticiens"], key=lambda p: p["distance_km"])]
+         Paragraph("<font size='8' color='#555555'>Par département, du plus proche au plus éloigné</font>",
+                   st_txt),
+         Spacer(1, 3)]
+    for code, libelle in (("92", "92 – Hauts-de-Seine"), ("95", "95 – Val-d'Oise")):
+        liste = sorted((p for p in r["praticiens"] if p["cp"].startswith(code)), key=lambda p: p["distance_km"])
+        if liste:
+            h.append(Paragraph(libelle, st_sousdep))
+            h += [bloc(p, note=f"<font color='#1F3A5F'>≈ {km(p['distance_km'])} km de l'hôpital</font>")
+                  for p in liste]
     ajout = r.get("ajout_93_hors_rayon", [])
     if ajout:
         h += [Paragraph("93 – SEINE-SAINT-DENIS", st_dep),
