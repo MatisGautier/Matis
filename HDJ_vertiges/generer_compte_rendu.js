@@ -254,9 +254,9 @@ out.push(sub("6.2", "Examen oculomoteur"));
   const w = [2600, CW - 2600];
   out.push(table(w, [
     headerRow([H("Épreuve", w[0]), H("Observations", w[1])]),
-    [cell("Poursuite oculaire", w[0], { bold: true }), cell("Normale, régulière et symétrique.", w[1])],
-    [cell("Saccades", w[0], { bold: true }), cell("Latence, vitesse et précision dans les limites de la normale.", w[1])],
-    [cell("Test optocinétique", w[0], { bold: true }), cell("Réponses présentes et symétriques.", w[1])],
+    [cell("Poursuite oculaire", w[0], { bold: true }), cell("", w[1])],
+    [cell("Saccades", w[0], { bold: true }), cell("", w[1])],
+    [cell("Test optocinétique", w[0], { bold: true }), cell("", w[1])],
   ]));
 }
 out.push(sub("6.3", "Tests cinétiques (fauteuil rotatoire)"));
@@ -279,12 +279,7 @@ out.push(sub("6.4", "Épreuve calorique"));
     [cell("OD", w[0], { bold: true }), cell("", w[1]), cell("", w[2]), cell("", w[3])],
     [cell("Déficit unilatéral (Jongkees)", w[0], { bold: true, fill: C.sub }), cell("........ %  côté : ........", w[1] + w[2] + w[3], { span: 3 })],
     [cell("Prépondérance directionnelle", w[0], { bold: true, fill: C.sub }), cell("........ %  vers : ........", w[1] + w[2] + w[3], { span: 3 })],
-    [cell("Conclusion", w[0], { bold: true, fill: C.sub }), cell([
-      P("Réponses vestibulaires présentes et comparables des deux côtés."),
-      P("Absence de prépondérance directionnelle significative."),
-      P("Absence de déficit vestibulaire unilatéral significatif."),
-      P("Pas d’argument en faveur d’une hyporéflectivité vestibulaire unilatérale ou bilatérale."),
-    ], w[1] + w[2] + w[3], { span: 3 })],
+    [cell("Conclusion", w[0], { bold: true, fill: C.sub }), cell([P(""), P("")], w[1] + w[2] + w[3], { span: 3 })],
   ]));
   out.push(note("VPL : vitesse de la phase lente du nystagmus. Seuils usuels : déficit unilatéral > 20–25 %, prépondérance directionnelle > 25–30 % (selon les normes du laboratoire)."));
 }
@@ -346,54 +341,30 @@ out.push(sec(9, "EXAMEN RADIOLOGIQUE"));
   ], CW)]]));
 }
 
-// ---------------------------------------------------------------- 10. BILAN KINÉ
-out.push(sec(10, "BILAN KINÉSITHÉRAPIQUE VESTIBULAIRE"));
-{
-  const w = [3300, 1500, 2700, CW - 7500];
-  const row = (name, ref) => [cell(name, w[0], { bold: true }), cell("", w[1]), cell(ref, w[2], { color: C.grey }), cell("", w[3])];
-  out.push(table(w, [
-    headerRow([H("Évaluation", w[0]), H("Résultat", w[1], { align: AlignmentType.CENTER }), H("Repère", w[2]), H("Observations", w[3])]),
-    row("EVA vertiges / instabilité", "/10"),
-    row("DHI – Dizziness Handicap Inventory", "/100 — léger 16–34, modéré 36–52, sévère ≥ 54"),
-    row("Appui unipodal YO, G / D (s)", "< 5 s : risque de chute"),
-    row("Timed Up and Go (s)", "> 13,5 s : risque de chute"),
-    row("DGI – Dynamic Gait Index", "/24 — ≤ 19 : risque de chute"),
-    row("Short FES-I (peur de tomber)", "/28 — ≥ 14 : préoccupation élevée"),
-    row("Dépendance visuelle", "Sensibilité aux environnements visuels"),
-    row("Chutes dans les 12 derniers mois", "Nombre"),
-    [cell("Conclusion", w[0], { bold: true, fill: C.sub }), cell([
-      opts(["Indication à une rééducation vestibulaire", "Pas d’indication"]),
-      fill("Objectifs : ", w[1] + w[2] + w[3] - 180),
-    ], w[1] + w[2] + w[3], { span: 3 })],
-  ]));
-}
-
-// ---------------------------------------------------------------- 11. SYNTHÈSE (texte fourni)
-out.push(sec(11, "SYNTHÈSE MÉDICALE DU SÉJOUR", true));
+// ---------------------------------------------------------------- 10. SYNTHÈSE
+out.push(sec(10, "SYNTHÈSE MÉDICALE DU SÉJOUR", true));
 out.push(body("Patient(e) hospitalisé(e) en HDJ pour exploration de vertiges et/ou de troubles de l’équilibre."));
-out.push(body("L’évaluation clinique vestibulaire retrouve :", { after: 40 }));
-["Absence de nystagmus spontané ou provoqué.", "Examen oculomoteur sans anomalie.",
-  "Absence d’argument clinique en faveur d’un déficit vestibulaire périphérique.", "Tests positionnels négatifs.",
-  "Équilibre statique et dynamique globalement conservé."].forEach((s) => out.push(bullet(s)));
-out.push(body("L’exploration vidéonystagmographique ne met pas en évidence d’anomalie vestibulaire significative. L’audiométrie retrouve une audition dans les limites de la normale bilatéralement.", { spacing: { before: 80, after: 80, line: 276 } }));
-out.push(body([t("Au total : ", { bold: true, size: BODY }), t("bilan vestibulaire clinique et instrumental globalement rassurant, sans anomalie objectivée lors des explorations réalisées.", { size: BODY })]));
+["Évaluation clinique vestibulaire :", "Vidéonystagmographie :", "Audiométrie :"].forEach((s) => { out.push(fill(s + " ", CW, { bold: true, after: 60 })); out.push(fill("", CW, { after: 60 })); });
+out.push(fill("Au total : ", CW, { bold: true, after: 60 }));
+out.push(fill("", CW, { after: 60 }));
+out.push(fill("", CW, { after: 60 }));
 
-// ---------------------------------------------------------------- 12–14 : listes à compléter
+// ---------------------------------------------------------------- 11–13 : listes à compléter
 const fillList = (items) => items.forEach((s) => out.push(fill(s + " ", CW, { box: true, after: 60 })));
-out.push(sec(12, "PROJET THÉRAPEUTIQUE ET CONDUITE À TENIR"));
+out.push(sec(11, "PROJET THÉRAPEUTIQUE ET CONDUITE À TENIR"));
 fillList(["Traitement médicamenteux :", "Indication à une rééducation vestibulaire :", "Conseils et mesures de prévention :",
   "Examens complémentaires à programmer :", "Consultation spécialisée à prévoir :", "Suivi ORL :", "Suivi par le médecin traitant :"]);
 
-out.push(sec(13, "TRAITEMENT DE SORTIE"));
+out.push(sec(12, "TRAITEMENT DE SORTIE"));
 fillList(["Traitement habituel poursuivi :", "Modification thérapeutique :", "Nouveau traitement :", "Traitement arrêté :"]);
 out.push(P(cb("Absence de traitement médicamenteux spécifique"), { after: 60 }));
 
-out.push(sec(14, "SUITE À DONNER ET CONTINUITÉ DES SOINS"));
+out.push(sec(13, "SUITE À DONNER ET CONTINUITÉ DES SOINS"));
 ["Rendez-vous médicaux :", "Examens complémentaires à réaliser :", "Soins infirmiers / rééducation vestibulaire :", "Résultats en attente :"]
   .forEach((s) => out.push(fill(s + " ", CW, { after: 60 })));
 
 // ---------------------------------------------------------------- 15. ADMINISTRATIF
-out.push(sec(15, "INFORMATION ADMINISTRATIVE (*)"));
+out.push(sec(14, "INFORMATION ADMINISTRATIVE (*)"));
 {
   const w = [CW / 2, CW / 2], iw = w[0] - 180;
   out.push(table(w, [
