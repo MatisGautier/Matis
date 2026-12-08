@@ -1,0 +1,186 @@
+{
+ "source": "https://sffrv.com/patients/praticiens-kinesitherapeutes/",
+ "consulte_le": "2026-12-08",
+ "praticiens": [
+  {
+   "id": 4544,
+   "nom": "DANET Vincent",
+   "adresse": "25 Rue de Versailles",
+   "complement": "",
+   "cp": "78150",
+   "ville": "Le Chesnay",
+   "tel": "0139552470",
+   "materiel": "FR/OKN/VNS/PFS"
+  },
+  {
+   "id": 4637,
+   "nom": "GUILLOT Thierry",
+   "adresse": "1 Place Charles de Gaulle",
+   "complement": "",
+   "cp": "78180",
+   "ville": "Montigny Le Bretonneux",
+   "tel": "0982204738",
+   "materiel": "FR/OKN/VNS/VNG/VVS/RV/AVD/PFS/PFD/Gyroscope"
+  },
+  {
+   "id": 4423,
+   "nom": "ANSART Bruno",
+   "adresse": "3 Résidence Lenôtre",
+   "complement": "",
+   "cp": "78120",
+   "ville": "Rambouillet",
+   "tel": "0130411299",
+   "materiel": "FR/OKN/VNS"
+  },
+  {
+   "id": 4834,
+   "nom": "ROUX Thibault",
+   "adresse": "24 Rue du Moulin de la Galette",
+   "complement": "",
+   "cp": "78190",
+   "ville": "Trappes",
+   "tel": "0130628162",
+   "materiel": "FR/OKN/VNS"
+  },
+  {
+   "id": 8850,
+   "nom": "GACER Charlyne",
+   "adresse": "20 Esplanade du Grand siècle",
+   "complement": "",
+   "cp": "78000",
+   "ville": "Versailles",
+   "tel": "0765155116",
+   "materiel": "FR/VNS"
+  },
+  {
+   "id": 4752,
+   "nom": "MOAL Yann",
+   "adresse": "7 Bis A Rue Porte de Buc",
+   "complement": "",
+   "cp": "78000",
+   "ville": "Versailles",
+   "tel": "0139503636",
+   "materiel": "FR/OKN/VNS"
+  },
+  {
+   "id": 8515,
+   "nom": "HUSSEIN Tarek",
+   "adresse": "10 Avenue Gabriel Péri",
+   "complement": "",
+   "cp": "92160",
+   "ville": "Antony",
+   "tel": "0642021023",
+   "materiel": "FR/VNS/RV"
+  },
+  {
+   "id": 4511,
+   "nom": "CHARIER Jean-Michel",
+   "adresse": "2 Rue Michelet",
+   "complement": "",
+   "cp": "92100",
+   "ville": "Boulogne",
+   "tel": "0148257334",
+   "materiel": "FR/OKN/VNS/PFS/PFD"
+  },
+  {
+   "id": 4722,
+   "nom": "LOUCHE Patrick",
+   "adresse": "30 Rue du Fief",
+   "complement": "",
+   "cp": "92100",
+   "ville": "Boulogne",
+   "tel": "0146214000",
+   "materiel": "FR/OKN/VNG/VVS"
+  },
+  {
+   "id": 4867,
+   "nom": "TERPRAUT Olivier",
+   "adresse": "3 Rue du 6 Juin 1944",
+   "complement": "",
+   "cp": "92100",
+   "ville": "Boulogne Billancourt",
+   "tel": "0660571480",
+   "materiel": "FR/OKN/VNS/VHIT/AVD/VVS/RV"
+  },
+  {
+   "id": 4874,
+   "nom": "TOURILLON Antoine",
+   "adresse": "8Q Avenue Menelotte",
+   "complement": "",
+   "cp": "92700",
+   "ville": "Colombes",
+   "tel": "0767952406",
+   "materiel": "FR/OKN/VNS/VNG/VHIT/AVD/VVS/RV"
+  },
+  {
+   "id": 4663,
+   "nom": "JANIAUD Pierre",
+   "adresse": "13 Rue de Normandie",
+   "complement": "",
+   "cp": "92400",
+   "ville": "Courbevoie",
+   "tel": "0628625650",
+   "materiel": "FR"
+  },
+  {
+   "id": 4836,
+   "nom": "SAADOUN Franck",
+   "adresse": "153 Avenue Charles de Gaulle",
+   "complement": "",
+   "cp": "92200",
+   "ville": "Neuilly-sur-Seine",
+   "tel": "0147452883",
+   "materiel": "FR/OKN/VNS/PFS/PFD/RV"
+  },
+  {
+   "id": 4671,
+   "nom": "KIRSCHER Stéphane",
+   "adresse": "2 Bis Rue du Dr Georges Lafosse",
+   "complement": "",
+   "cp": "92170",
+   "ville": "Vanves",
+   "tel": "0614478168",
+   "materiel": "FR/OKN/PFS/VNS/MULTITEST"
+  },
+  {
+   "id": 4760,
+   "nom": "MORDEFROID-COUSTILLIÈRE Agnès",
+   "adresse": "4 Ter Avenue Victor Basch",
+   "complement": "",
+   "cp": "92170",
+   "ville": "Vanves",
+   "tel": "0147364456",
+   "materiel": "FR/OKN/VNS/VVS/PFS/PFD"
+  },
+  {
+   "id": 4661,
+   "nom": "JACQUEMARD Julien",
+   "adresse": "2 Rue Cristino Garcia",
+   "complement": "",
+   "cp": "95600",
+   "ville": "Eaubonne",
+   "tel": "0134166645",
+   "materiel": "OKN/VNG"
+  },
+  {
+   "id": 4464,
+   "nom": "BLIN Eric",
+   "adresse": "5 Avenue Louis Armand",
+   "complement": "",
+   "cp": "95120",
+   "ville": "Ermont",
+   "tel": "0139344537",
+   "materiel": "FR/VNS/VNG/VOG/RV/OKN/Equitest/PEO : OVEMP-CVEMP"
+  },
+  {
+   "id": 8251,
+   "nom": "GAUTIER Matis",
+   "adresse": "5 Avenue Louis Armand",
+   "complement": "",
+   "cp": "95120",
+   "ville": "Ermont",
+   "tel": "0139344537",
+   "materiel": "FR/VNS/VNG/VHIT/AVD/VVS/PFD/RV"
+  }
+ ]
+}
