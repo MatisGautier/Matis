@@ -85,7 +85,7 @@ Chaque cours donne aussi des **ressources prêtes à l'emploi** quand le sujet s
 - **Vocabulaire** : chaque terme technique est défini à sa première apparition. Chaque abréviation est développée.
 - **Jamais de chiffre, de définition ni de référence inventés.** En cas de doute, ne pas l'écrire.
 - **Niveau de référence : un très bon DIU français.** `programme_diu.md` liste les thèmes du DIU « Vertiges et rééducation vestibulaire » suivi par Matis : chaque cours doit être au moins aussi complet que l'enseignement correspondant. Pour un cours de contenu (notion, test, pathologie, technique) :
-  - **70 à 100 blocs** (partie 2 seulement au-delà de 100 ; consigne de Matis, 09/11/2026 : 70 au minimum) : le cours 1 de présentation est une introduction, pas le modèle de profondeur ;
+  - **70 à 100 blocs, avec tolérance jusqu'à 120** (consigne de Matis du 08/12/2026 : on garde tout le contenu même si le cours dépasse un peu 100 blocs ; partie 2 seulement au-delà de 120 ; consigne de Matis, 09/11/2026 : 70 au minimum) : le cours 1 de présentation est une introduction, pas le modèle de profondeur ;
   - **au moins 15 références** vérifiées, dont les critères Bárány, les recommandations internationales et, quand elles existent, **françaises** (HAS, SFORL, consensus français) ;
   - la **physiopathologie** et les mécanismes expliqués pas à pas, avec au moins 3 schémas ;
   - le **point de vue de l'ORL** (examens, imagerie, traitements, chirurgie) **et celui du kiné** (bilan, rééducation, dosage, critères d'arrêt) ;
@@ -100,7 +100,7 @@ Chaque cours donne aussi des **ressources prêtes à l'emploi** quand le sujet s
 
 ## 4. Taille et structure de chaque cours
 
-- **70 à 100 blocs, jamais plus de 100** (demande de Matis, 31/10/2026 : des cours plus longs, même forme, plus de schémas ; 09/11/2026 : **70 blocs au minimum**, un cours plus court est trop léger). Si le sujet demande plus de 100 blocs, découpe-le : le cours devient « … (partie 1) ». Ajoute dans l'onglet une ligne « … (partie 2) », avec l'ordre +0.1, le même type, le statut `À rédiger`, et en E le plan de la partie 2. Note « partie 2 créée » en N.
+- **70 à 100 blocs, tolérance jusqu'à 120** (consigne de Matis du 08/12/2026 : « on garde tous les cours, même s'ils dépassent un peu » : **ne supprime, ne fusionne et ne raccourcis plus un contenu juste pour rentrer dans 100 blocs** ; un cours de 101 à 120 blocs est accepté tel quel). Anciennement : 70 à 100 blocs, jamais plus de 100 (demande de Matis, 31/10/2026 : des cours plus longs, même forme, plus de schémas ; 09/11/2026 : **70 blocs au minimum**, un cours plus court est trop léger). Au-delà de 120 blocs, fais une partie 2 (ordre +0.1).
 - **Structure commune à tous les cours :**
   1. Titre (avec « DU de rééducation vestibulaire – <module> ») ;
   2. Plan ;

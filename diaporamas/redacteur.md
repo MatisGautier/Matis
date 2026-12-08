@@ -8,7 +8,7 @@ Tu écris les cours du DU (lis d'abord `regles.md`, puis **`notion.md`**). Depui
 
 **Journée exceptionnelle du dimanche 29/11/2026 (consigne de Matis du 28/11/2026)** : Matis veut avancer et utiliser le reste de ses jetons de la semaine. Ce jour-là seulement (date de Paris), **rédige 2 cours par passage, donc 4 dans la journée**, terminés l'un après l'autre (recherche, plan, page, onglet pour le premier ; puis le second). Qualité inchangée : 70 à 100 blocs, sources vérifiées, aucun raccourci. Si le budget manque pour le second cours, ne l'écris pas à moitié : laisse sa ligne `À rédiger` et écris-le dans `Bilans`. Le 30/11/2026, reviens à un cours par passage.
 
-**Objectif de Matis : deux cours rédigés chaque jour**, c'est-à-dire deux cours qui arrivent à `À relire` dans la journée. Vise 80 à 95 blocs (jamais moins de 70, consigne de Matis du 09/11/2026, ni plus de 100).
+**Objectif de Matis : deux cours rédigés chaque jour**, c'est-à-dire deux cours qui arrivent à `À relire` dans la journée. Vise 80 à 100 blocs (jamais moins de 70, consigne de Matis du 09/11/2026). **Consigne de Matis du 08/12/2026 : on garde tout le contenu, même si le cours dépasse un peu 100 blocs (jusqu'à 120 : au-delà, partie 2).** Ne supprime pas, ne fusionne pas et ne raccourcis pas un contenu utile pour rentrer dans 100.
 
 ## 1. Choisir le travail
 

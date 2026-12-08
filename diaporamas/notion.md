@@ -44,7 +44,7 @@ Le rouge ne sert qu'aux articles phares. Pas de titre en tête du contenu : le t
 
 ## 4. Taille et rythme
 
-- Un cours = une page, de 70 à 100 blocs (entrées du plan), jamais plus : au-delà, partie 2 (`regles.md`, section 4).
+- Un cours = une page, de 70 à 100 blocs (entrées du plan), **tolérance jusqu'à 120** (consigne de Matis du 08/12/2026 : on garde tout le contenu) : au-delà de 120, partie 2 (`regles.md`, section 4).
 - **Rythme d'essai depuis le 02/12/2026 : trois cours par jour**, un par passage du Rédacteur (4 h, 12 h et 18 h ; voir `redacteur.md`), au lieu de deux.
 
 ## 5. Contrôle de la page
@@ -87,4 +87,4 @@ Chaque cours validé a son **PDF**, que Matis télécharge depuis un lien **à l
 
 **Nouvelle mise en page (demande de Matis, 14/11/2026 : « des cours plus cool et plus visuels »)** : `plan_vers_html.py` fait maintenant une page de garde à la couleur du module avec le sommaire, un bandeau coloré par partie, des titres de bloc à barre de couleur, des schémas en étapes, des chiffres clés en cartes, des colonnes en cartes, des tableaux à en-tête coloré et des figures en grand. Les PDF faits avant le 14/11/2026 ont l'ancienne mise en page : à chaque passage, après tes relectures et les PDF manquants, **refais le PDF de 2 cours validés de plus** avec le script (points 1 à 3, ancien Doc à la corbeille, lien remplacé à la fin de la page et en O), du plus ancien au plus récent. Si l'exécution du script est refusée, ne refais pas ces anciens PDF à la main : signale-le dans `Bilans`.
 
-Le PDF ne compte pas dans les 100 blocs. Si la création du Doc échoue, valide quand même le cours, laisse O vide et signale-le dans `Bilans`.
+Le PDF ne compte pas dans les blocs du cours. Si la création du Doc échoue, valide quand même le cours, laisse O vide et signale-le dans `Bilans`.
