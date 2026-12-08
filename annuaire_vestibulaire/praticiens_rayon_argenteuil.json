@@ -68,5 +68,29 @@
    "materiel": "FR",
    "distance_km": 6.12
   }
+ ],
+ "ajout_93_hors_rayon": [
+  {
+   "id": 4695,
+   "nom": "LE BRUN Laurent",
+   "adresse": "17 Rue Alexandre Bachelet",
+   "complement": "",
+   "cp": "93400",
+   "ville": "Saint-Ouen",
+   "tel": "0672863706",
+   "materiel": "FR/OKN/VNS",
+   "distance_km": 8.89
+  },
+  {
+   "id": 4746,
+   "nom": "MEREL Philippe",
+   "adresse": "17 Rue Alexandre Bachelet",
+   "complement": "",
+   "cp": "93400",
+   "ville": "Saint-Ouen",
+   "tel": "0612992415",
+   "materiel": "FR/OKN/VNS",
+   "distance_km": 8.89
+  }
  ]
 }

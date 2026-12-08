@@ -46,7 +46,7 @@ def main() -> None:
         p.wrapOn(c, larg - 2 * marge, 30)
         p.drawOn(c, marge, haut - marge - 20)
         s = Paragraph(f"Praticiens à moins de {rayon} km du Centre hospitalier Victor Dupouy (Argenteuil) "
-                      f"dans le 92, le 93 et le 95, et ensemble des Yvelines (78). Distances à vol d'oiseau. "
+                      f"dans le 92 et le 95, cabinet le plus proche du 93, et ensemble des Yvelines (78). Distances à vol d'oiseau. "
                       f"Source : annuaire de la SFFRV (sffrv.com), consulté le {consulte}.", st_sous)
         s.wrapOn(c, larg - 2 * marge, 40)
         s.drawOn(c, marge, haut - marge - 20 - s.height - 3)
@@ -66,12 +66,18 @@ def main() -> None:
     doc.addPageTemplates([PageTemplate(id="p", frames=cadres, onPage=decor)])
 
     h = [Paragraph(f"À MOINS DE {rayon} KM DU CH D'ARGENTEUIL", st_dep),
-         Paragraph("<font size='8' color='#555555'>92 · 93 · 95, du plus proche au plus éloigné</font>", st_txt),
+         Paragraph("<font size='8' color='#555555'>92 · 95, du plus proche au plus éloigné</font>", st_txt),
          Spacer(1, 5)]
     h += [bloc(p, note=f"<font color='#1F3A5F'>≈ {km(p['distance_km'])} km de l'hôpital</font>")
           for p in sorted(r["praticiens"], key=lambda p: p["distance_km"])]
-    h += [Paragraph("<font size='7.5' color='#555555'>Aucun praticien du 93 référencé dans ce rayon "
-                    "(le plus proche est à Saint-Ouen, à ≈ 8,9 km).</font>", st_txt)]
+    ajout = r.get("ajout_93_hors_rayon", [])
+    if ajout:
+        h += [Paragraph("93 – SEINE-SAINT-DENIS", st_dep),
+              Paragraph(f"<font size='8' color='#555555'>Aucun praticien du 93 à moins de {rayon} km ; "
+                        "cabinet le plus proche, hors rayon</font>", st_txt),
+              Spacer(1, 5)]
+        h += [bloc(p, note=f"<font color='#1F3A5F'>≈ {km(p['distance_km'])} km de l'hôpital</font>")
+              for p in ajout]
     h += [FrameBreak(), Paragraph("78 – YVELINES", st_dep)]
     y78 = sorted((p for p in tous["praticiens"] if p["cp"].startswith("78")),
                  key=lambda p: (VILLES.get(p["ville"], p["ville"]), p["nom"]))
