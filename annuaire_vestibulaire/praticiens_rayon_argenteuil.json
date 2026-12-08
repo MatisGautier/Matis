@@ -1,0 +1,72 @@
+{
+ "source": "https://sffrv.com/patients/praticiens-kinesitherapeutes/",
+ "consulte_le": "2026-12-08",
+ "centre": {
+  "nom": "Centre hospitalier Victor Dupouy, Argenteuil",
+  "lat": 48.95227,
+  "lng": 2.23225
+ },
+ "rayon_km": 7.5,
+ "departements": [
+  "92",
+  "93",
+  "95"
+ ],
+ "praticiens": [
+  {
+   "id": 4874,
+   "nom": "TOURILLON Antoine",
+   "adresse": "8Q Avenue Menelotte",
+   "complement": "",
+   "cp": "92700",
+   "ville": "Colombes",
+   "tel": "0767952406",
+   "materiel": "FR/OKN/VNS/VNG/VHIT/AVD/VVS/RV",
+   "distance_km": 3.65
+  },
+  {
+   "id": 4464,
+   "nom": "BLIN Eric",
+   "adresse": "5 Avenue Louis Armand",
+   "complement": "",
+   "cp": "95120",
+   "ville": "Ermont",
+   "tel": "0139344537",
+   "materiel": "FR/VNS/VNG/VOG/RV/OKN/Equitest/PEO : OVEMP-CVEMP",
+   "distance_km": 3.95
+  },
+  {
+   "id": 8251,
+   "nom": "GAUTIER Matis",
+   "adresse": "5 Avenue Louis Armand",
+   "complement": "",
+   "cp": "95120",
+   "ville": "Ermont",
+   "tel": "0139344537",
+   "materiel": "FR/VNS/VNG/VHIT/AVD/VVS/PFD/RV",
+   "distance_km": 3.95
+  },
+  {
+   "id": 4661,
+   "nom": "JACQUEMARD Julien",
+   "adresse": "2 Rue Cristino Garcia",
+   "complement": "",
+   "cp": "95600",
+   "ville": "Eaubonne",
+   "tel": "0134166645",
+   "materiel": "OKN/VNG",
+   "distance_km": 5.5
+  },
+  {
+   "id": 4663,
+   "nom": "JANIAUD Pierre",
+   "adresse": "13 Rue de Normandie",
+   "complement": "",
+   "cp": "92400",
+   "ville": "Courbevoie",
+   "tel": "0628625650",
+   "materiel": "FR",
+   "distance_km": 6.12
+  }
+ ]
+}

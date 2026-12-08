@@ -56,7 +56,7 @@ def tel(num: str) -> str:
     return ".".join(chiffres[i:i + 2] for i in range(0, len(chiffres), 2))
 
 
-def bloc(p: dict) -> KeepTogether:
+def bloc(p: dict, note: str = "") -> KeepTogether:
     # Nom composé (ex. MORDEFROID-COUSTILLIÈRE Agnès) : le prénom est le dernier mot.
     *noms, prenom = p["nom"].split(" ")
     nom = " ".join(noms)
@@ -68,6 +68,8 @@ def bloc(p: dict) -> KeepTogether:
     ville = VILLES.get(p["ville"], p["ville"])
     lignes.append(Paragraph(f"{p['adresse']}, {p['cp']} {ville}", st_txt))
     lignes.append(Paragraph(f"<b>Tél. {tel(p['tel'])}</b>", st_txt))
+    if note:
+        lignes.append(Paragraph(note, st_txt))
     if p["materiel"]:
         lignes.append(Paragraph(f"Matériel : {p['materiel']}", st_mat))
     lignes.append(Spacer(1, 7))
