@@ -100,7 +100,7 @@ Chaque cours donne aussi des **ressources prêtes à l'emploi** quand le sujet s
 
 ## 4. Taille et structure de chaque cours
 
-- **70 à 100 blocs, tolérance jusqu'à 120** (consigne de Matis du 08/12/2026 : « on garde tous les cours, même s'ils dépassent un peu » : **ne supprime, ne fusionne et ne raccourcis plus un contenu juste pour rentrer dans 100 blocs** ; un cours de 101 à 120 blocs est accepté tel quel). Anciennement : 70 à 100 blocs, jamais plus de 100 (demande de Matis, 31/10/2026 : des cours plus longs, même forme, plus de schémas ; 09/11/2026 : **70 blocs au minimum**, un cours plus court est trop léger). Au-delà de 120 blocs, fais une partie 2 (ordre +0.1).
+- **70 à 100 blocs, tolérance jusqu'à 120** (consigne de Matis du 08/12/2026 : « on garde tous les cours, même s'ils dépassent un peu » : **ne supprime, ne fusionne et ne raccourcis plus un contenu juste pour rentrer dans 100 blocs** ; un cours de 101 à 120 blocs est accepté tel quel ; **121 blocs accepté quand un mini-rappel ou un « En résumé » obligatoire l'exige**, précision de Matis du 12/12/2026). Anciennement : 70 à 100 blocs, jamais plus de 100 (demande de Matis, 31/10/2026 : des cours plus longs, même forme, plus de schémas ; 09/11/2026 : **70 blocs au minimum**, un cours plus court est trop léger). Au-delà de 120 blocs, fais une partie 2 (ordre +0.1).
 - **Structure commune à tous les cours :**
   1. Titre (avec « DU de rééducation vestibulaire – <module> ») ;
   2. Plan ;
