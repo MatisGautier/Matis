@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'IA avec modération</title>
+<meta name="claude:search" content="Petit livret illustré de douze pages, en français, sur l'usage modéré de l'intelligence artificielle, pensé comme cadeau du temps des Fêtes. On le feuillette page par page : notice d'utilisation humoristique, dix commandements, test de vérification, faits scientifiques sourcés, recette de prompt, quiz et défi des 12 jours. Style hivernal canadien : rouge, blanc, sapins, robot à tuque sur fond de flanelle à carreaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#c8102e;--red2:#9e0c24;--green:#1f4d3a;--ice:#e8f1f8;--ink:#1a1d21;--mute:#56606b;
+--bg1:light-dark(#b3122a,#5a0a17);--bg2:light-dark(#2a0a10,#120406)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;color:var(--ink);font:15.5px/1.5 Nunito,"Segoe UI",system-ui,sans-serif;overflow-x:clip;
+background-color:var(--bg1);
+background-image:linear-gradient(90deg,color-mix(in srgb,var(--bg2) 55%,transparent) 50%,transparent 50%),linear-gradient(color-mix(in srgb,var(--bg2) 55%,transparent) 50%,transparent 50%);
+background-size:64px 64px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px max(16px,4vw);margin-bottom:8px}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:10px 14px;border-radius:99px;background:rgb(0 0 0/.28);min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:#fff;color:var(--red);outline:none}
+main{padding:0 16px 40px}
+.sheet{position:relative;width:min(560px,100%);min-height:794px;margin:0 auto 28px;background:#fff;padding:42px 44px 30px;display:flex;flex-direction:column;border-radius:4px;box-shadow:0 18px 40px rgb(0 0 0/.35);overflow:hidden}
+.sheet>footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute);padding-top:12px;border-top:1.5px dashed #cdd8e4}
+.sheet>footer svg{width:14px;height:14px;fill:var(--red);vertical-align:-2px;margin-right:6px}
+h1,h2,h3{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:38px;color:var(--green);margin-bottom:8px}
+h3{font-size:21px;color:var(--green);margin:16px 0 6px}
+p{margin:0 0 10px}
+.lede{font-size:17px;color:#353d46;margin-bottom:16px}
+.ico{width:30px;height:30px;fill:var(--red);margin-bottom:8px;display:block}
+.box{background:var(--ice);border-radius:14px;padding:14px 18px;margin:12px 0}
+.box b.t{display:block;font-family:"Lilita One",Impact,sans-serif;font-weight:400;font-size:18px;color:var(--red);margin-bottom:4px}
+.small{font-size:13px;color:var(--mute)}
+ul,ol{margin:0;padding-left:20px}
+li{margin-bottom:6px}
+dl{margin:0}dt{font-weight:800;color:var(--red);margin-top:6px}dd{margin:0}
+/* cover */
+.cover{background:var(--red);color:#fff;padding:40px 36px 26px}
+.cover h1{font-size:50px;color:#fff;margin:6px 0 10px}
+.cover .sub{font-size:19px;font-weight:600;max-width:24em}
+.cover .ed{font-weight:800;font-size:14px;opacity:.9}
+.cover svg.art{width:calc(100% + 72px);margin:18px -36px 0;display:block}
+.cover>footer{border-top-color:rgb(255 255 255/.4);color:#fff}
+.cover>footer svg{fill:#fff}
+/* bars */
+.prompt{font-weight:800;font-size:18px;margin:10px 0 8px}
+.bar{display:grid;grid-template-columns:8.2em minmax(0,1fr) 3em;gap:10px;align-items:center;margin:6px 0;font-weight:600}
+.bar i{display:block;height:20px;border-radius:6px;background:var(--green)}
+.bar.odd i{background:var(--red)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+/* commandments */
+ol.cmd{list-style:none;padding:0;counter-reset:c}
+ol.cmd li{counter-increment:c;display:grid;grid-template-columns:42px minmax(0,1fr);gap:8px;align-items:baseline;margin-bottom:9px}
+ol.cmd li::before{content:counter(c,upper-roman);font-family:"Lilita One",Impact,sans-serif;color:var(--red);font-size:20px;text-align:right}
+/* two columns */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:6px 0 10px}
+.two>div{border-radius:14px;padding:14px 16px}
+.yes{background:#e3f1ea}.no{background:#fbe5e8}
+.two h3{margin:0 0 8px;font-size:22px}
+.no h3{color:var(--red)}
+.two ul{padding-left:18px}.two li{font-size:14px;margin-bottom:5px}
+/* steps */
+.steps{display:grid;gap:8px;margin:10px 0}
+.step{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:center;background:var(--ice);border-radius:12px;padding:9px 14px}
+.step b{font-family:"Lilita One",Impact,sans-serif;font-weight:400;font-size:22px;color:#fff;background:var(--green);border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+.chat{margin:8px 0 10px}
+.chat p{border-radius:14px;padding:9px 14px;margin:0 0 6px;max-width:88%}
+.chat .q{background:#eef0f3;margin-left:auto}
+.chat .a{background:var(--green);color:#fff}
+.stamp{display:inline-block;font-family:"Lilita One",Impact,sans-serif;color:var(--red);border:2.5px solid var(--red);border-radius:8px;padding:2px 10px;transform:rotate(-3deg);font-size:18px;margin:2px 0 8px}
+/* energy */
+.eq{background:var(--ice);border-radius:14px;padding:12px 16px;font-size:14.5px;margin:10px 0}
+.big{font-family:"Lilita One",Impact,sans-serif;font-size:42px;color:var(--red);line-height:1}
+.dots{display:flex;flex-wrap:wrap;gap:2px;margin:6px 0}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--green);display:block}
+/* recipe */
+.ing li{list-style:none;margin-left:-20px;padding-left:26px;position:relative}
+.ing li::before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--red)}
+.ex{border:2px dashed var(--green);border-radius:14px;padding:12px 16px;font-style:italic;margin:10px 0}
+/* quiz + checklist */
+.q li,.days li{list-style:none;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;margin-left:-20px;margin-bottom:8px}
+.sq{width:18px;height:18px;border:2px solid var(--green);border-radius:4px;margin-top:2px}
+.res{display:grid;gap:7px;margin-top:10px}
+.res div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;border-radius:12px;padding:8px 12px;font-size:14.5px}
+.res b{font-family:"Lilita One",Impact,sans-serif;font-weight:400;font-size:20px;text-align:center}
+.r1{background:#e3f1ea}.r1 b{color:var(--green)}.r2{background:#fff3d6}.r2 b{color:#8a5a00}.r3{background:#fbe5e8}.r3 b{color:var(--red)}
+.days li{font-size:14.5px;margin-bottom:6px;grid-template-columns:22px 26px minmax(0,1fr)}
+.days em{font-style:normal;font-family:"Lilita One",Impact,sans-serif;color:var(--red);font-size:17px}
+/* back */
+.back{background:var(--green);color:#fff;align-items:center;text-align:center;justify-content:center}
+.back h2{color:#fff;font-size:44px;margin:26px 0 6px}
+.tag{position:relative;background:#fff;color:var(--ink);width:min(330px,100%);border-radius:18px 18px 18px 18px;padding:46px 26px 22px;text-align:left;transform:rotate(-2deg);box-shadow:0 10px 24px rgb(0 0 0/.3)}
+.tag::before{content:"";position:absolute;top:16px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #dfe6ec}
+.tag p{font-weight:800;color:var(--red);margin:0 0 4px;font-size:15px}
+.tag .ln{border-bottom:1.5px solid #9aa7b4;height:28px;margin-bottom:12px}
+.back .colo{max-width:28em;font-size:13.5px;opacity:.92;margin-top:18px}
+.back>footer{border-top-color:rgb(255 255 255/.35);color:#fff;width:100%}
+.back>footer svg{fill:#fff}
+@media(max-width:600px){
+ main{padding:0 8px 30px}
+ .sheet{min-height:0;padding:30px 20px 22px}
+ .cover{padding:30px 20px 22px}.cover h1{font-size:38px}.cover svg.art{width:calc(100% + 40px);margin-inline:-20px}
+ h2{font-size:32px}.two{grid-template-columns:minmax(0,1fr)}
+ .bar{grid-template-columns:6.6em minmax(0,1fr) 2.8em}
+}
+@page{size:A5;margin:0}
+@media print{
+ body{background:none}nav{display:none}main{padding:0}
+ .sheet{width:148mm;height:210mm;min-height:0;margin:0;border-radius:0;box-shadow:none;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="leaf" viewBox="0 0 100 100"><path d="M50 4 56 20 64 15 61 37 74 24 77 32 91 29 85 44 95 48 72 66 75 75 53 71 54 96 46 96 47 71 25 75 28 66 5 48 15 44 9 29 23 32 26 24 39 37 36 15 44 20Z"/></symbol>
+ <symbol id="flake" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M50 6v88M12 28l76 44M12 72l76-44"/><path d="M38 12l12 12 12-12M38 88l12-12 12 12M10 42l16-4-4-16M90 58l-16 4 4 16M10 58l16 4-4 16M90 42l-16-4 4-16"/></g></symbol>
+</svg>
+
+<nav aria-label="Pages du livret">
+ <a href="#couverture">Couverture</a><a href="#notice">Notice</a><a href="#quoi">C'est quoi ?</a><a href="#commandements">Commandements</a><a href="#oui-non">Vas-y / lâche ça</a><a href="#verifier">Vérifier</a><a href="#cerveau">Cerveau</a><a href="#planete">Planète</a><a href="#recette">Recette</a><a href="#quiz">Quiz</a><a href="#defi">Défi</a><a href="#endos">Endos</a>
+</nav>
+
+<main>
+
+<!-- 1 · Couverture -->
+<section class="sheet cover" id="couverture">
+ <div class="ed">Édition du temps des Fêtes 2026</div>
+ <h1>L'IA, à consommer avec modération</h1>
+ <p class="sub">Petit guide de survie numérique pour le réveillon, les partys de bureau et le reste de l'hiver.</p>
+ <svg class="art" viewBox="0 0 480 330" role="img" aria-label="Un petit robot coiffé d'une tuque rouge et d'un foulard à carreaux tient une tasse de chocolat chaud dans un paysage enneigé, la nuit, entre des sapins.">
+  <defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22406e"/><stop offset="1" stop-color="#7f9fc8"/></linearGradient>
+   <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe9f3"/></linearGradient>
+   <pattern id="plaid" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#c8102e"/><rect width="7" height="14" fill="#2a0a10" opacity=".45"/><rect width="14" height="7" fill="#2a0a10" opacity=".45"/></pattern>
+   <clipPath id="cHead"><rect x="185" y="122" width="110" height="84" rx="26"/></clipPath>
+   <clipPath id="cBody"><rect x="192" y="204" width="96" height="88" rx="22"/></clipPath>
+   <clipPath id="cHat"><path d="M181 138C183 96 210 74 240 74S297 96 299 138Z"/></clipPath>
+  </defs>
+  <rect width="480" height="330" fill="url(#sky)"/>
+  <circle cx="404" cy="62" r="34" fill="#fff" opacity=".12"/><circle cx="404" cy="62" r="22" fill="#f3f1e8"/><circle cx="412" cy="56" r="20" fill="#2f4d7c" opacity=".18"/>
+  <!-- far hills + pines -->
+  <path d="M0 210C70 180 130 192 200 200S340 172 480 190V330H0Z" fill="#c6d6e8"/>
+  <g fill="#6f8eaf">
+   <path d="M40 205l14-40 14 40Z"/><path d="M70 203l10-30 10 30Z"/><path d="M360 192l14-42 14 42Z"/><path d="M392 190l11-32 11 32Z"/><path d="M430 194l12-36 12 36Z"/>
+  </g>
+  <!-- near snow -->
+  <path d="M0 262C90 238 170 250 240 254S400 236 480 248V330H0Z" fill="url(#snow)"/>
+  <path d="M0 296C120 284 300 300 480 288V330H0Z" fill="#e6eef6"/>
+  <!-- near pines -->
+  <g>
+   <path d="M62 272 100 150 138 272Z" fill="#1f4d3a"/><path d="M100 150 138 272H100Z" fill="#163a2b"/>
+   <path d="M100 150 82 208 92 202 100 210 108 202 118 208Z" fill="#fff"/><rect x="94" y="272" width="12" height="14" fill="#5a3a24"/>
+   <path d="M380 268 412 166 444 268Z" fill="#1f4d3a"/><path d="M412 166 444 268H412Z" fill="#163a2b"/>
+   <path d="M412 166 397 214 405 209 412 216 419 209 427 214Z" fill="#fff"/><rect x="406" y="268" width="12" height="12" fill="#5a3a24"/>
+   <path d="M18 286 40 214 62 286Z" fill="#2a5d46"/><path d="M40 214 62 286H40Z" fill="#1f4d3a"/>
+  </g>
+  <!-- robot shadow -->
+  <ellipse cx="252" cy="300" rx="78" ry="9" fill="#b7c9dc"/>
+  <!-- legs -->
+  <rect x="208" y="284" width="24" height="16" rx="6" fill="#9fb0c2"/><rect x="250" y="284" width="24" height="16" rx="6" fill="#9fb0c2"/>
+  <!-- body -->
+  <rect x="192" y="204" width="96" height="88" rx="22" fill="#eef2f6"/>
+  <rect x="254" y="200" width="40" height="96" fill="#cfd8e2" clip-path="url(#cBody)"/>
+  <path d="M196 268V226" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="212" y="232" width="52" height="38" rx="9" fill="#1a2633"/>
+  <use href="#leaf" x="226" y="237" width="24" height="24" fill="#e0323f"/>
+  <!-- arms -->
+  <path d="M197 226Q170 238 170 256" stroke="#cfd8e2" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M284 224Q312 206 316 182" stroke="#cfd8e2" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <circle cx="317" cy="176" r="11" fill="#eef2f6"/>
+  <!-- mug -->
+  <path d="M188 250a10 10 0 0 1 0 18" stroke="#1f4d3a" stroke-width="5" fill="none"/>
+  <rect x="150" y="242" width="40" height="36" rx="6" fill="#1f4d3a"/><rect x="176" y="242" width="14" height="36" fill="#163a2b" rx="3"/>
+  <ellipse cx="170" cy="243" rx="20" ry="4" fill="#6b3e26"/>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"><path d="M162 234q-6-8 0-16t0-16"/><path d="M176 232q-6-8 0-16"/></g>
+  <!-- head -->
+  <rect x="185" y="122" width="110" height="84" rx="26" fill="#eef2f6"/>
+  <rect x="258" y="118" width="40" height="90" fill="#cfd8e2" clip-path="url(#cHead)"/>
+  <rect x="199" y="140" width="82" height="52" rx="15" fill="#1a2633"/>
+  <g stroke="#8fe3ff" stroke-width="5" stroke-linecap="round" fill="none"><path d="M215 166q8-9 16 0"/><path d="M249 166q8-9 16 0"/><path d="M228 177q12 9 24 0"/></g>
+  <circle cx="213" cy="179" r="4" fill="#ff7b8a" opacity=".7"/><circle cx="267" cy="179" r="4" fill="#ff7b8a" opacity=".7"/>
+  <!-- scarf -->
+  <rect x="188" y="198" width="104" height="17" rx="8" fill="url(#plaid)"/>
+  <rect x="262" y="206" width="20" height="50" rx="6" fill="url(#plaid)"/>
+  <path d="M264 256v6M270 256v7M276 256v6" stroke="#c8102e" stroke-width="3" stroke-linecap="round"/>
+  <!-- tuque -->
+  <path d="M181 138C183 96 210 74 240 74S297 96 299 138Z" fill="#c8102e"/>
+  <rect x="252" y="70" width="60" height="70" fill="#9e0c24" clip-path="url(#cHat)"/>
+  <path d="M208 92q10-10 24-14" stroke="#e8505f" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <rect x="176" y="124" width="128" height="22" rx="10" fill="#f6f8fa"/>
+  <g stroke="#d6dde5" stroke-width="2"><path d="M190 127v16M202 127v16M214 127v16M226 127v16M238 127v16M250 127v16M262 127v16M274 127v16M286 127v16"/></g>
+  <circle cx="240" cy="68" r="16" fill="#fff"/><circle cx="245" cy="72" r="10" fill="#dfe6ee"/>
+  <!-- snow -->
+  <g fill="#fff">
+   <circle cx="30" cy="40" r="3"/><circle cx="90" cy="90" r="2.5"/><circle cx="150" cy="30" r="3"/><circle cx="330" cy="40" r="2.5"/><circle cx="350" cy="120" r="3"/><circle cx="460" cy="130" r="2.5"/><circle cx="20" cy="150" r="2"/><circle cx="130" cy="140" r="2.5"/><circle cx="300" cy="100" r="2"/><circle cx="440" cy="20" r="2"/><circle cx="200" cy="40" r="2"/><circle cx="60" cy="120" r="2"/>
+  </g>
+ </svg>
+ <footer><span><svg><use href="#leaf"/></svg>Un cadeau pour garder la tête froide</span><span>Notice incluse</span></footer>
+</section>
+
+<!-- 2 · Notice -->
+<section class="sheet" id="notice">
+ <svg class="ico"><use href="#leaf"/></svg>
+ <h2>Notice d'utilisation</h2>
+ <p class="lede" style="margin-bottom:6px">À lire attentivement avant de demander à l'IA de la lire à ta place.</p>
+ <dl>
+  <dt>Composition</dt><dd>Des milliards de paramètres, une bonne partie d'Internet, aucune goutte de sirop d'érable.</dd>
+  <dt>Indications</dt><dd>Brouillons, explications, résumés, corrections, recettes avec les restes de dinde.</dd>
+  <dt>Posologie</dt><dd>Quelques questions bien posées par jour. Ne pas dépasser la dose à partir de laquelle tu ne sais plus écrire une carte de Noël tout seul.</dd>
+  <dt>Contre-indications</dt><dd>Déclarations d'amour, condoléances, mots de passe, numéro d'assurance sociale, secrets de famille et la recette de tourtière de grand-maman.</dd>
+  <dt>Effets secondaires possibles</dt><dd>Confiance excessive, cerveau sur pilote automatique, réponses inventées avec aplomb, dépendance aux listes à puces.</dd>
+  <dt>En cas de surdosage</dt><dd>Fermer l'écran, mettre sa tuque, aller dehors. Si les symptômes persistent, appeler sa grand-mère.</dd>
+  <dt>Conservation</dt><dd>Garder hors de portée des devoirs pas encore faits.</dd>
+ </dl>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>2</span></footer>
+</section>
+
+<!-- 3 · C'est quoi -->
+<section class="sheet" id="quoi">
+ <svg class="ico"><use href="#flake"/></svg>
+ <h2>C'est quoi, au juste ?</h2>
+ <p class="lede">ChatGPT, Claude, Gemini, Copilot : ce sont des <b>modèles de langage</b>. Des programmes entraînés sur d'immenses quantités de textes pour prédire, mot après mot, la suite la plus probable.</p>
+ <p>Imagine un perroquet qui aurait lu toute la bibliothèque mais qui n'aurait jamais mis le nez dehors en janvier. Il parle très bien. Il ne sait pas toujours de quoi.</p>
+ <div class="box">
+  <div class="prompt">« Le père Noël a une longue… »</div>
+  <div id="bars"></div>
+  <p class="small" style="margin:6px 0 0">Probabilités illustratives : le vrai calcul se fait sur des dizaines de milliers de mots possibles, à chaque mot.</p>
+ </div>
+ <h3>Ce qu'il faut retenir</h3>
+ <ul>
+  <li>Elle ne « sait » pas : elle <b>prédit</b> ce qui sonne juste.</li>
+  <li>Ce qui sonne juste n'est pas toujours vrai.</li>
+  <li>Elle ne remplace ni ton jugement, ni ta matante.</li>
+ </ul>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>3</span></footer>
+</section>
+
+<!-- 4 · Commandements -->
+<section class="sheet" id="commandements">
+ <svg class="ico"><use href="#leaf"/></svg>
+ <h2>Les dix commandements du réveillon numérique</h2>
+ <ol class="cmd" style="margin-top:12px">
+  <li>Tu penseras d'abord, tu demanderas ensuite.</li>
+  <li>Tu vérifieras tout ce qui compte : dates, chiffres, santé, argent, droit.</li>
+  <li>Tu ne confieras ni mots de passe, ni données personnelles, ni les potins de la famille.</li>
+  <li>Tu écriras toi-même tes cartes de vœux. Même avec des fautes.</li>
+  <li>Tu diras quand l'IA t'a aidé.</li>
+  <li>Tu lui demanderas de t'expliquer tes devoirs, pas de les faire.</li>
+  <li>Tu garderas ton sens critique comme ta tuque : bien vissé sur la tête.</li>
+  <li>Tu préféreras une vraie jasette autour de la table à une conversation avec un robot.</li>
+  <li>Tu te méfieras des photos, vidéos et voix un peu trop parfaites.</li>
+  <li>Tu fermeras l'écran au moins une fois par jour pour aller voir tomber la neige.</li>
+ </ol>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>4</span></footer>
+</section>
+
+<!-- 5 · Vas-y / lâche ça -->
+<section class="sheet" id="oui-non">
+ <svg class="ico"><use href="#flake"/></svg>
+ <h2>Vas-y… ou lâche ça</h2>
+ <p class="lede" style="margin-bottom:8px">Une bonne pelle, ça sert à déneiger l'entrée. Pas à décorer le salon.</p>
+ <div class="two">
+  <div class="yes"><h3>Vas-y</h3><ul>
+   <li>Trouver une idée de cadeau de dernière minute</li>
+   <li>Comprendre une notion difficile : « explique-moi comme si j'avais 10 ans »</li>
+   <li>Adoucir un courriel trop sec</li>
+   <li>Planifier un menu avec les restes</li>
+   <li>Pratiquer ton anglais, ton espagnol, ton cri du hockey</li>
+   <li>Vaincre la page blanche</li>
+  </ul></div>
+  <div class="no"><h3>Lâche ça</h3><ul>
+   <li>Diagnostiquer ta toux : appelle plutôt Info-Santé (811 dans plusieurs provinces) ou ton médecin</li>
+   <li>Prendre une grande décision de vie à ta place</li>
+   <li>Remplacer un ami à qui parler</li>
+   <li>Écrire au complet le discours pour le mariage de ta sœur</li>
+   <li>Tricher à un examen</li>
+   <li>Croire une info dont elle ne donne pas la source</li>
+  </ul></div>
+ </div>
+ <div class="box"><b class="t">La règle de la glissade</b>Si tu ne pourrais pas remonter la côte tout seul, ne la descends pas en traîne sauvage avec l'IA. Autrement dit : n'utilise ses réponses que là où tu es capable de les vérifier.</div>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>5</span></footer>
+</section>
+
+<!-- 6 · Vérifier -->
+<section class="sheet" id="verifier">
+ <svg class="ico"><use href="#leaf"/></svg>
+ <h2>Le test du sirop d'érable</h2>
+ <p class="lede">Le vrai sirop, ça se goûte. Une vraie info, ça se vérifie.</p>
+ <p>Une IA peut inventer une citation, une loi, une date ou une étude scientifique complète. On appelle ça une <b>hallucination</b>. Elle ne ment pas : elle ne sait pas qu'elle ne sait pas.</p>
+ <div class="chat">
+  <p class="q">Qui a inventé la poutine ?</p>
+  <p class="a">C'est Jean-Pierre Poutineau, en 1842, à Trois-Rivières.</p>
+ </div>
+ <span class="stamp">Inventé de toutes pièces</span>
+ <p class="small">Exemple fictif. En vrai, plusieurs villes du Centre-du-Québec se disputent l'invention, dans les années 1950.</p>
+ <div class="steps">
+  <div class="step"><b>1</b><span>Demande-lui ses sources.</span></div>
+  <div class="step"><b>2</b><span>Ouvre-les pour vrai : une source qui n'existe pas, ça arrive.</span></div>
+  <div class="step"><b>3</b><span>Recoupe avec une deuxième source fiable et indépendante.</span></div>
+  <div class="step"><b>4</b><span>Trop beau pour être vrai ? C'est souvent que ça l'est.</span></div>
+ </div>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>6</span></footer>
+</section>
+
+<!-- 7 · Cerveau -->
+<section class="sheet" id="cerveau">
+ <svg class="ico"><use href="#flake"/></svg>
+ <h2>Ton cerveau, ce muscle</h2>
+ <p class="lede" style="margin-bottom:6px">Comme les jambes après trois semaines de tourtière : si on ne s'en sert pas, ça rouille.</p>
+ <div class="box"><b class="t">Ce que dit la science</b>
+  <p><b>MIT Media Lab, 2025</b> (Kosmyna et coll.). 54 participants ont rédigé des textes avec ChatGPT, avec un moteur de recherche ou avec leur seule tête. Le groupe ChatGPT avait la connectivité cérébrale la plus faible (EEG) et peinait davantage à citer son propre texte.</p>
+  <p class="small">Limites : petit échantillon, prépublication non évaluée par les pairs.</p>
+ </div>
+ <div class="box"><b class="t">Ce que dit encore la science</b>
+  <p><b>Microsoft Research et Carnegie Mellon, CHI 2025</b> (Lee et coll.). Chez 319 travailleurs, plus la confiance envers l'IA était grande, moins ils déclaraient exercer leur esprit critique.</p>
+  <p class="small">Limites : données déclarées par les participants ; une corrélation n'est pas une causalité.</p>
+ </div>
+ <h3>Le réflexe des cinq minutes</h3>
+ <p>Cherche seul cinq minutes, puis demande à l'IA de <b>critiquer</b> ta réponse plutôt que de la produire. Tu gardes le muscle, elle fait le coach.</p>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>7</span></footer>
+</section>
+
+<!-- 8 · Planète -->
+<section class="sheet" id="planete">
+ <svg class="ico"><use href="#leaf"/></svg>
+ <h2>Et la planète, elle ?</h2>
+ <p class="lede" style="margin-bottom:8px">Une question, c'est presque rien. Des milliards par jour, c'est autre chose.</p>
+ <div class="eq">
+  <p style="margin:0 0 6px">Énergie d'une requête texte, selon deux estimations de 2025 :</p>
+  <p style="margin:0"><b>≈ 0,24 Wh</b> : requête médiane à Gemini, selon Google<br><b>≈ 0,3 Wh</b> : requête typique à ChatGPT, selon Epoch AI</p>
+ </div>
+ <p style="margin:0">Pour comparer, faisons bouillir <b>1 litre d'eau</b> pour le thé :</p>
+ <div class="eq" style="font-variant-numeric:tabular-nums">4,18 kJ/(kg·K) × 1 kg × 80 K ≈ 334 kJ ≈ <b>93 Wh</b> <span class="small">(sans les pertes)</span></div>
+ <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap"><span class="big">300 à 400</span><span>requêtes texte pour une seule bouilloire</span></div>
+ <div class="dots" id="dots" aria-hidden="true"></div>
+ <p class="small">Une pastille = une requête (350 au total). Images, vidéos et longues tâches coûtent bien plus, sans compter l'eau de refroidissement et la fabrication des puces.</p>
+ <h3>Réflexes sobres</h3>
+ <ul>
+  <li>Une question claire plutôt que dix floues, et pas 40 images pour une seule carte de Noël.</li>
+  <li>Pour l'heure d'ouverture du dépanneur, un moteur de recherche fait souvent l'affaire.</li>
+ </ul>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>8</span></footer>
+</section>
+
+<!-- 9 · Recette -->
+<section class="sheet" id="recette">
+ <svg class="ico"><use href="#flake"/></svg>
+ <h2>La tourtière à prompts</h2>
+ <p class="lede">Recette pour bien parler à une IA. Rendement : une réponse utile du premier coup, ou presque.</p>
+ <h3>Ingrédients</h3>
+ <ul class="ing">
+  <li><b>1 rôle</b> : « Tu es un animateur de party de famille… »</li>
+  <li><b>1 contexte</b> : qui tu es, pour qui, pourquoi.</li>
+  <li><b>1 tâche claire</b>, avec un verbe d'action.</li>
+  <li><b>1 format</b> : liste, tableau, 100 mots…</li>
+  <li><b>1 pincée de contraintes</b> : ton, longueur, ce qu'il faut éviter.</li>
+  <li><b>1 exemple</b>, facultatif mais goûteux.</li>
+ </ul>
+ <h3>Préparation</h3>
+ <p>Mélanger. Envoyer. <b>Goûter</b> (relire). Rectifier l'assaisonnement (reformuler). Servir en disant d'où vient la recette.</p>
+ <div class="ex">« Tu es un animateur de party de famille. Nous serons 14 au réveillon, de 6 à 88 ans. Propose 5 jeux sans écran de 10 minutes chacun, en liste, avec le matériel nécessaire. Rien qui demande de courir : grand-papa a une hanche neuve. »</div>
+ <p class="small">Temps de préparation : 1 minute. Temps de réflexion à garder pour soi : tout le reste.</p>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>9</span></footer>
+</section>
+
+<!-- 10 · Quiz -->
+<section class="sheet" id="quiz">
+ <svg class="ico"><use href="#leaf"/></svg>
+ <h2>Es-tu accro ?</h2>
+ <p class="lede">Coche ce qui te ressemble. Sois honnête : personne ne regarde (sauf le père Noël).</p>
+ <ul class="q">
+  <li><span class="sq"></span><span>Tu as déjà demandé à une IA quoi répondre à un texto de ta mère.</span></li>
+  <li><span class="sq"></span><span>Tu dis « merci » à l'IA plus souvent qu'au chauffeur d'autobus.</span></li>
+  <li><span class="sq"></span><span>Ta lettre au père Noël a été rédigée par un robot.</span></li>
+  <li><span class="sq"></span><span>Tu ne te souviens plus de la dernière fois que tu as cherché quelque chose dans un livre.</span></li>
+  <li><span class="sq"></span><span>Tu as déjà copié-collé une réponse sans la relire.</span></li>
+  <li><span class="sq"></span><span>Devant un problème, ton premier réflexe est d'ouvrir l'appli, avant même d'y penser.</span></li>
+ </ul>
+ <div class="res">
+  <div class="r1"><b>0–1</b><span><b style="font-size:16px">Caribou zen.</b> Tu utilises l'IA comme une pelle : quand il neige.</span></div>
+  <div class="r2"><b>2–3</b><span><b style="font-size:16px">Chaussée glissante.</b> Rien de grave, mais ralentis dans les courbes.</span></div>
+  <div class="r3"><b>4–6</b><span><b style="font-size:16px">Tempête de verglas.</b> Prescription : une partie de cartes, une marche dehors et une jasette avec un humain.</span></div>
+ </div>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>10</span></footer>
+</section>
+
+<!-- 11 · Défi -->
+<section class="sheet" id="defi">
+ <svg class="ico"><use href="#flake"/></svg>
+ <h2>Le défi des douze jours de Noël</h2>
+ <p class="lede">Un petit geste par jour, du 25 décembre au 5 janvier.</p>
+ <ol class="days" id="days"></ol>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>11</span></footer>
+</section>
+
+<!-- 12 · Endos -->
+<section class="sheet back" id="endos">
+ <div class="tag">
+  <p>Pour</p><div class="ln"></div>
+  <p>De la part de</p><div class="ln"></div>
+  <p>Petit mot</p><div class="ln"></div><div class="ln" style="margin-bottom:4px"></div>
+ </div>
+ <h2>Joyeuses Fêtes !</h2>
+ <p style="font-size:18px;font-weight:600">Et une année 2027 pleine d'intelligence, artificielle avec modération, naturelle à volonté.</p>
+ <p class="colo">Ce livret a été préparé avec l'aide d'une IA, puis relu par un humain. Comme il se doit. Sources : Kosmyna et coll., MIT Media Lab (2025) ; Lee et coll., CHI 2025 ; Google, mesure de l'impact environnemental de l'inférence de Gemini (2025) ; Epoch AI (2025).</p>
+ <footer><span><svg><use href="#leaf"/></svg>L'IA avec modération</span><span>12</span></footer>
+</section>
+
+</main>
+
+<script>
+{
+ const bars=[["barbe",64],["liste",18],["tuque",9],["hypothèque",1]];
+ document.getElementById('bars').innerHTML=bars.map(([w,p],i)=>`<div class="bar${i==3?' odd':''}"><span>${w}</span><i style="width:${p/64*100}%"></i><span>${p} %</span></div>`).join('');
+ document.getElementById('dots').innerHTML='<i></i>'.repeat(350);
+ const days=["Écris une carte de Noël à la main.","Cuisine une recette de famille en demandant conseil à quelqu'un, pas à une appli.","Pose une question à l'IA, puis vérifie la réponse dans deux sources.","Cherche seul dix minutes avant de demander de l'aide.","Fais-toi expliquer un sujet par l'IA, puis réexplique-le à quelqu'un, sans écran.","Une journée complète sans IA. Note comment tu te sens.","Lis vingt pages d'un vrai livre en papier.","Demande à l'IA de critiquer ton idée plutôt que de la faire à ta place.","Montre à quelqu'un de plus âgé ou de plus jeune comment l'utiliser prudemment.","Sors dehors : patin, raquette, glissade ou bonhomme de neige.","Repère en ligne une image générée par IA et explique comment tu l'as su.","Écris trois résolutions pour 2027, à la main, avec ton propre cerveau."];
+ document.getElementById('days').innerHTML=days.map((d,i)=>`<li><span class="sq"></span><em>${i+1}</em><span>${d}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
