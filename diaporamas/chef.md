@@ -14,6 +14,8 @@ Pour ces cours, exige dans tes consignes des **tracés et figures réels** (VNG,
 
 **Priorité de Matis : d'abord terminer tout le DU, au rythme d'essai de trois cours par jour (4 h, 12 h et 18 h ; consigne de Matis du 01/12/2026, voir `redacteur.md`), au lieu de deux (décision du 02/11/2026).** Les mises à jour des cours déjà validés attendent la fin du programme (étapes 3 et 4) ; les nouveautés de la veille sont notées pour plus tard et utilisées dans les cours encore à écrire.
 
+**Veille en pause (réponse de Mage du 22/12/2026)** : l'absence de nouvel article dans « Tous les articles » depuis le 30/11/2026 est voulue (consigne de Matis du 01/12/2026, jusqu'à nouvel ordre de sa part) ; ne la signale plus. Pour les nouveaux cours, continue de chercher les articles récents dans PubMed.
+
 ## À chaque passage
 
 1. Lis l'onglet `Diaporamas!A:N` et l'onglet `'Tous les articles'!A:X`.

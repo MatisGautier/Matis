@@ -15,11 +15,17 @@ Mise en page « cours visuel » (demande de Matis, 14/11/2026) :
 - encadrés « À retenir », mini-rappels (bleu), mini-conclusions (jaune), articles phares ;
 - puces dans une carte claire et deux lignes vides entre les blocs.
 Uniquement du HTML que Google Docs sait importer (tableaux, couleurs de fond, bordures).
+Google Docs n'importe pas les images .webp (constat du 21/12/2026) : elles sont téléchargées,
+converties en JPEG (image entière, sans recadrage) et intégrées au HTML. En cas d'échec,
+l'adresse d'origine est gardée et un avertissement est écrit sur la sortie d'erreur.
 """
+import base64
 import html
+import io
 import json
 import re
 import sys
+import urllib.request
 
 ROUGE = "#c62828"
 GRIS = "#6b6b76"
@@ -168,6 +174,26 @@ def cartes(elements):
     return "".join(out)
 
 
+def adresse_image(url):
+    """Adresse à mettre dans <img> : les .webp deviennent un JPEG intégré."""
+    if not url.split("?")[0].lower().endswith(".webp"):
+        return url
+    try:
+        from PIL import Image
+        req = urllib.request.Request(url, headers={"User-Agent": "du-vestibulaire-figures/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            im = Image.open(io.BytesIO(r.read())).convert("RGBA")
+        fond = Image.new("RGB", im.size, "white")
+        fond.paste(im, mask=im.getchannel("A"))
+        fond.thumbnail((1400, 1400))
+        sortie = io.BytesIO()
+        fond.save(sortie, "JPEG", quality=88)
+        return "data:image/jpeg;base64," + base64.b64encode(sortie.getvalue()).decode("ascii")
+    except Exception as e:
+        print(f"ATTENTION : figure .webp non convertie, absente du PDF : {url} ({e})", file=sys.stderr)
+        return url
+
+
 def schema(sc):
     if not sc:
         return ""
@@ -175,7 +201,7 @@ def schema(sc):
     if t == "image":
         cap = inline(sc.get("credit", ""))
         return (f'<p style="text-align:center;margin:8px 0 2px 0">'
-                f'<img src="{html.escape(sc["url"])}" style="max-width:100%;width:560px"></p>'
+                f'<img src="{html.escape(adresse_image(sc["url"]))}" style="max-width:100%;width:560px"></p>'
                 + table1(f'<span style="font-size:8.5pt;color:{GRIS}">🖼️ <i>{cap}</i></span>',
                          "#f6f6f8", pad=5, align="center"))
     if t == "flux":

@@ -30,7 +30,7 @@ Dans la ligne « Sources » d'un bloc : `SFORL 2023, recommandation n° X (grade
 | Tests d'équilibre, vHIT, VNG, fauteuil, questionnaires | n° 9, 10 et 11 |
 | VPPB (diagnostic Bárány, manœuvres, drapeaux rouges) | n° 12 (et 18 pour le VPPB post-traumatique) |
 | Névrite vestibulaire | n° 13 |
-| Patient « stabilisé » | n° 14 |
+| Maladie de Ménière (entre les crises, après gentamicine ou chirurgie, VPPB intercritique ; définition du patient « stabilisé ») | n° 14 |
 | Migraine vestibulaire | n° 15 |
 | Paroxysmie vestibulaire | n° 16 |
 | Origine vasculaire, drapeau rouge d'insuffisance vertébro-basilaire | n° 17 et 23 |
@@ -63,7 +63,7 @@ Consigne de Matis du 30/11/2026 : ce qui compte surtout, c'est le **contenu**. N
 11. **Auto-questionnaires** : recommandés pour les symptômes et la qualité de vie (B) ; le choix dépend du paramètre à mesurer.
 12. **VPPB** : vidéonystagmoscopie à l'examen (accord) ; critères de la Bárány (A) ; chercher les drapeaux rouges avant les manœuvres (accord) ; canal postérieur : Epley ou Sémont (A) ; canal horizontal géotropique : Gufoni, position prolongée côté sain ou barbecue (B) ; pas de consensus pour les formes agéotropiques et antérieures.
 13. **Névrite vestibulaire** : rééducation la plus précoce possible (A) ; privilégier l'adaptation sur l'habituation, programme individualisé, pas de stabilisation du regard sans mouvement de tête (B).
-14. **Patient « stabilisé »** : plus de crise rotatoire mais déséquilibre persistant ; délai à préciser (environ 3 mois dans la littérature).
+14. **Maladie de Ménière** : pas de rééducation de l'équilibre chez le patient non stabilisé ou en période critique (accord). Rééducation recommandée si troubles de l'équilibre ou sensations vertigineuses chroniques entre les crises (B) ; si déficit vestibulaire non compensé, spontané et progressif ou provoqué par la chirurgie ou la gentamicine (accord) ; si VPPB intercritique (B). Adapter la rééducation à la plainte et au bilan vestibulaire objectif, avec un thérapeute (accord) ; conseiller des activités physiques qui sollicitent l'équilibre si une instabilité persiste (accord) ; pas d'auto-rééducation en cas d'atteinte intercritique avec impression rotatoire : séances guidées par un spécialiste (accord). Patient « stabilisé » = plus de crise rotatoire mais altération persistante de l'équilibre (accord) ; délai à préciser, 3 mois retrouvés dans la littérature. (Résumé complété le 22/12/2026 par Mage, d'après le PDF, p. 49-50.)
 15. **Migraine vestibulaire** : rééducation recommandée si symptômes chroniques (B) ; améliore aussi les céphalées (C).
 16. **Paroxysmie vestibulaire** : rééducation si déficit associé, syndrome irritatif ou dépendance visuelle (accord).
 17. **Origine vasculaire** : pas de recommandation de rééducation (accord).
