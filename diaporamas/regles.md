@@ -179,10 +179,10 @@ Un cours est généré à partir de son plan JSON avec `scripts/plan_vers_notion
 
 Quand un cours **déjà `Validé`** change (correction, nouvelle partie, nouvelle référence, nouvelle recommandation), trois choses sont obligatoires :
 1. **Onglet `Nouveautés`** du tableau (spreadsheetId `1ew0uNsjIzrlfRefVzLT_g6LJTSBakgM6ce6BAWDgLBE`) : ajoute une ligne (`append_values` sur `Nouveautés!A:E`) : A = date du jour (`JJ/MM/AAAA`), B = module (`M01`…), C = numéro et titre du cours, D = ce qui a changé, en deux phrases maximum et précis, E = **ce que ça change pour la pratique du kiné**, en une phrase concrète (geste, test, dosage, orientation, conseil au patient). Si rien ne change pour la pratique, écris « Pas de changement pour la pratique » : ne laisse pas E vide.
-2. **Mail à Matis** (`send_message`, à son adresse seulement) : objet « [DU] Mise à jour – <numéro> <titre> », quatre lignes : ce qui a changé, ce que ça change pour ta pratique, lien vers le cours, lien vers la page « Nouveautés » du site.
+2. **Plus de mail par cours** (consigne de Matis du 23/12/2026) : n'envoie PAS de mail « [DU] Mise à jour ». La ligne de `Nouveautés` suffit : le Héraut en fait un petit message dans le résumé du matin (section « Actus du DU »), et le site affiche la notification (colonne I et page « Nouveautés »).
 3. **Colonne I de `Diaporamas`** : date de la mise à jour. Le site affiche alors « Mis à jour le … » en rouge pendant 30 jours.
 
-Un cours validé pour la première fois n'est pas une mise à jour : pas de ligne dans `Nouveautés`, l'annonce du petit mail suffit.
+**Nouveau cours validé pour la première fois, nouvelle partie (ex. 705,1) ou partie modifiée** : ajoute aussi une ligne dans `Nouveautés`, avec D commençant par « Nouveau cours : » ou « Nouvelle partie : » ou « Partie modifiée : » (et la partie concernée) et E rempli comme ci-dessus. C'est cette ligne qui alimente le message du matin et la notification du site.
 
 ## 12. Partage (Notion)
 
