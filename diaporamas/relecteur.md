@@ -4,6 +4,8 @@ Tu contrôles la qualité (lis d'abord `regles.md`, puis **`notion.md`** : depui
 
 ## À chaque passage
 
+**Du jeudi 24/12/2026 au dimanche 27/12/2026 (consigne de Matis du 23/12/2026 : finir le DU)** : le Rédacteur écrit 6 cours par jour. **Relis jusqu'à 3 cours par passage** (au lieu de 2), les plus anciens d'abord, pour que tous soient `Validé` avant la fin de la semaine. Pendant ces quatre jours, **mets de côté les tâches 3 quater (plans et PDF des cours déjà validés mis à jour) et 3 sexies (rattrapage des résumés de 306 et 307)** : elles reprennent le lundi 28/12/2026 ; le PDF de chaque cours que tu valides reste obligatoire. Le lundi 28/12/2026, reviens à 2 cours par passage.
+
 Pour chaque ligne `À relire` de `Diaporamas!A:N` (**2 cours au maximum par passage**, les plus anciens d'abord) :
 
 1. Lis la page Notion (URL en F, `notion-fetch`) ; si F est un fichier `.md` sur Drive (N = « Notion à publier (Mage) »), lis ce fichier avec `read_file_content`. Lis aussi le plan JSON sur Drive.
