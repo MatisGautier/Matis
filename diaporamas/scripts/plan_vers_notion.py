@@ -102,6 +102,7 @@ def bloc(d):
         out.append(f"### {titre}")
         out += puces(d.get("puces"))
         out += schema(d.get("schema"))
+        out += schema(d.get("schema2"))  # deuxième figure du bloc (cas du 513)
     elif t == "colonnes":
         out.append(f"### {titre}")
         out.append("<columns>")

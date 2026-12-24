@@ -8,7 +8,7 @@ Ce qui ne s'applique plus : `regles.md` section 6 pour les tailles, positions et
 
 ## 1. Le plan JSON reste la source
 
-Le cours s'écrit d'abord en plan JSON, **au même format qu'avant** (`scripts/construire_diapos.py`, en tête du fichier) : une entrée par bloc (`contenu`, `colonnes`, `tableau`, `retenir`, `section`, `phares`, `references`…), 70 à 100 entrées, une source sur chaque entrée, au moins un visuel (`schema` : `flux`, `cercles`, `chiffres` ou `image`) une entrée sur deux. Le plan est enregistré sur Drive comme avant (dossier du module, « plan – <Ordre>. <Titre>.json », en deux fichiers s'il est long). Il permet les mises à jour, et un diaporama si Matis en veut un.
+Le cours s'écrit d'abord en plan JSON, **au même format qu'avant** (`scripts/construire_diapos.py`, en tête du fichier) : une entrée par bloc (`contenu`, `colonnes`, `tableau`, `retenir`, `section`, `phares`, `references`…), 70 à 100 entrées, une source sur chaque entrée, au moins un visuel (`schema` : `flux`, `cercles`, `chiffres` ou `image`) une entrée sur deux. Deuxième figure d'un bloc `contenu` : `schema2` (pris en compte par les scripts depuis le 24/12/2026). Le plan est enregistré sur Drive comme avant (dossier du module, « plan – <Ordre>. <Titre>.json », en deux fichiers s'il est long). Il permet les mises à jour, et un diaporama si Matis en veut un.
 
 ## 2. Du plan à la page Notion
 

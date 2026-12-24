@@ -242,7 +242,9 @@ def convertir(titre_page, lignes, titre_cours=None, categorie=""):
         mi = re.match(r'^<image source="([^"]+)">(.*?)</image>$', s)
         if m or mi:
             url, cap = (m.group(2), m.group(1)) if m else (mi.group(1), mi.group(2))
-            courant["schema"] = {"type": "image", "url": url, "credit": nettoie(cap)}
+            # deuxième figure d'un même bloc (cas du 513) : ne pas écraser la première
+            cle = "schema2" if courant.get("schema") else "schema"
+            courant[cle] = {"type": "image", "url": url, "credit": nettoie(cap)}
             i += 1
             continue
         if s.startswith("- ") or re.match(r"^\d+\. ", s) or re.match(r"^\t+- ", l):

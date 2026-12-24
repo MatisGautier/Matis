@@ -263,7 +263,7 @@ def bloc(d):
         corps = puces(d.get("puces"))
         if corps:
             corps = table1(corps, "#fafafc", pad=8)
-        out = titre_bloc(titre, icone_titre(tit)) + corps + schema(d.get("schema"))
+        out = titre_bloc(titre, icone_titre(tit)) + corps + schema(d.get("schema")) + schema(d.get("schema2"))
     elif t == "colonnes":
         out = titre_bloc(titre, icone_titre(tit)) + colonnes(d.get("colonnes", []))
     elif t == "tableau":
