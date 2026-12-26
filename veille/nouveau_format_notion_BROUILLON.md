@@ -88,7 +88,7 @@ Les pages des catégories « Synthèses thématiques » et « Fiches patients »
 
 ## 10. Questions à trancher par Matis
 
-1. Les 7 catégories et leurs couleurs sont-elles les bonnes ? Faut-il des sous-catégories (par pathologie) ou des vues suffisent-elles ?
+1. ~~Les 7 catégories et leurs couleurs~~ : **validées par Matis le 26/12/2026**. Reste : sous-catégories par pathologie, ou des vues suffisent-elles ? (par défaut : des vues.)
 2. 3 articles par passage (2 phares + 1 nouveauté), ou plus, ou moins ?
 3. Faut-il convertir toutes les fiches PDF existantes dans la base, ou seulement celles de score ≥ 8 ?
 4. Les articles de la base doivent-ils aussi apparaître sur le site bdd.kinevestibulaire.fr ? Si oui, avec le même mot de passe que les cours ?
@@ -99,5 +99,5 @@ Les pages des catégories « Synthèses thématiques » et « Fiches patients »
 ## 11. Lancement
 
 - Samedi 26/12 et dimanche 27/12 : Matis corrige ce brouillon.
-- Dimanche soir : Mage crée la base Notion, la page de test avec un article phare complet (par exemple le HINTS de Kattah 2009) pour validation de la trame.
+- Dimanche soir (27/12, demandé par Matis le 26/12/2026) : la base Notion est créée, la page de test avec un article phare complet (par exemple le HINTS de Kattah 2009) pour validation de la trame.
 - Lundi 28/12 : relance de Furet et de Scribe sur le nouveau format, avec les consignes corrigées.
