@@ -47,6 +47,16 @@ Vues : une par catégorie (comme les intercalaires), « Articles phares », « C
 
 Les pages des catégories « Synthèses thématiques » et « Fiches patients » ont leur propre trame : une synthèse relie 4 à 8 articles et conclut sur la pratique ; une fiche patient tient sur une page, en langage simple, avec les signes d'alerte.
 
+## 4 bis. Fiche patient = une vraie infographie (consigne de Matis du 26/12/2026)
+
+Une fiche patient n'est pas un texte mis en page : c'est une **infographie A4 recto, prête à remettre**, que le patient comprend en 2 minutes sans explication.
+- **Structure visuelle** : titre clair et accroche (« Votre VPPB en 1 page »), le problème expliqué par un schéma simple, ce qui se passe (3 à 5 étapes illustrées), **ce que vous pouvez faire** (gestes, exercices en pictogrammes numérotés, dosage : combien de fois, combien de temps), **ce qu'il faut éviter**, **quand consulter** (encadré d'alerte rouge avec les signes qui imposent d'appeler un médecin ou le 15), suivi (ce que le kiné contrôlera), pied de page avec le cabinet et la date.
+- **Style** : couleur violette de la catégorie, grands titres, pictogrammes et schémas libres de droits ou dessinés pour l'occasion, 3 niveaux de lecture (titre, puces, détails), police lisible, contraste suffisant, niveau de lecture simple (phrases courtes, mots expliqués, sigles développés). Pas de jargon sans traduction.
+- **Contenu** : issu du cours et des articles de la base (PMID vérifiés cités en bas de page, en petit) ; aucun chiffre ou conseil non sourcé ; mêmes garde-fous que les cours (contre-indications, drapeaux rouges).
+- **Formats livrés** : PDF A4 à imprimer, image PNG (pour mail ou téléphone) et la page dans la base Notion (catégorie « Fiches patients »). Pour les enfants et les parents : version adaptée, avec le vocabulaire de l'enfant.
+- **Production** : un script de génération graphique (à partir de `generer_fiche_patient.py`, enrichi de schémas SVG) ; l'agent vérifie le rendu (page lue en image) avant de la ranger.
+- **Validation** : la première fiche (VPPB) est montrée à Matis pour valider le style avant d'en produire d'autres.
+
 ## 5. Ordre de travail
 
 1. **Articles phares d'abord** (jusqu'à épuisement de la liste) : récupérés dans les cours validés (références de la section « articles phares » et « pour aller plus en profondeur »), puis dans la liste de référence de `veille/regles.md` (Halmagyi 1988, Kattah 2009, Epley 1992, Bárány, recommandations HAS, SFORL 2023, APTA 2022, Cochrane…). Priorité aux phares liés aux cours des modules déjà validés.
@@ -95,6 +105,13 @@ Les pages des catégories « Synthèses thématiques » et « Fiches patients »
 5. Les phares sont-ils listés par un agent (à partir des cours) ou veux-tu valider une liste d'abord ?
 6. Les synthèses thématiques : une par mois, ou dès que le seuil de 4 articles est atteint ?
 7. Souhaites-tu un PDF automatique de chaque page, ou seulement à la demande ?
+
+## 10 bis. Site bdd.kinevestibulaire.fr : mise à jour automatique
+
+- **Cours** : déjà automatique. Le site relit l'onglet « Site » du tableau toutes les 5 minutes, sans action de Matis.
+- **Veille** : même principe, **zéro action quotidienne**. Les agents ajoutent une ligne par article ou fiche patient dans un onglet « Site veille » du tableau (titre, catégorie, date, résumé en une phrase, lien Notion, lien du PDF ou de l'image). Le site lit cet onglet comme celui des cours et affiche une page par catégorie (« intercalaires »), avec « Nouveau » pendant 14 jours.
+- **Une seule fois** : Matis publie l'onglet « Site veille » sur le web en CSV, colle le lien dans la page Administration du site et envoie par FileZilla les fichiers modifiés (je les prépare et te dis lesquels remplacer ; le dossier `data/` n'est jamais écrasé).
+- **À décider** : comment les kinés ouvrent les pages Notion (page partagée par lien par Matis, ce que les agents ne font jamais) ou si le site affiche directement le PDF et l'image de la fiche. Par défaut, le site ne montre que le PDF ou l'image, sans partager Notion.
 
 ## 11. Lancement
 
