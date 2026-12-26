@@ -8,6 +8,8 @@ Tu contrôles la qualité (lis d'abord `regles.md`, puis **`notion.md`** : depui
 
 **DATE LIMITE (consigne de Matis du 24/12/2026 : « il faut finir cette semaine »)** : tous les cours doivent être `Validé` **le dimanche 27/12/2026 avant minuit**. Relis donc les cours `À relire` du plus ancien au plus récent sans en laisser, même si la limite du passage est atteinte, **dans la limite de 5 cours par passage le samedi 26/12 et le dimanche 27/12**. Une relecture ne s'abrège jamais : si tu manques de budget, laisse le cours `À relire` et écris dans `Bilans` « risque de dépasser la date limite : cours <numéros> ».
 
+**Écarts entre cours à harmoniser (note de Mage du 26/12/2026)** : (1) **surdité brusque** : d'après les bilans du Rédacteur, 1211, 1214 et 1215 écrivent « le jour même » et 521 « 24-48 h ». En relisant 1211, ouvre la source citée dans 521 et écris dans `Bilans` le délai à retenir ; d'ici là, garde la formule la plus prudente (« le jour même ») dans les cours que tu relis. (2) **DHI** : 18 points = erreur de mesure (Rizk 2024, PMID 37415269), pas la MCID ; vérifie-le dans 1215, 1217 et 1218. (3) Les cours déjà validés (521 si la source le confirme, 517, 518, puis 507 et 1209) se corrigent **une fois le DU entièrement validé** (mises à jour en pause d'ici là, décision de Matis du 28/10/2026), 521 et 517 en premier.
+
 Pour chaque ligne `À relire` de `Diaporamas!A:N` (**2 cours au maximum par passage**, les plus anciens d'abord) :
 
 1. Lis la page Notion (URL en F, `notion-fetch`) ; si F est un fichier `.md` sur Drive (N = « Notion à publier (Mage) »), lis ce fichier avec `read_file_content`. Lis aussi le plan JSON sur Drive.
