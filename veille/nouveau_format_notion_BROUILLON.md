@@ -54,12 +54,12 @@ Les pages des catégories « Synthèses thématiques » et « Fiches patients »
 3. **Synthèses thématiques** (une par thème, quand 4 articles ou plus existent sur le thème) et **fiches patients**.
 4. **Conversion progressive** des fiches PDF existantes vers la base (2 par passage, sans jamais supprimer les anciens PDF).
 
-## 6. Rythme et budget (à fixer par Matis)
+## 6. Rythme et budget (décision de Matis du 26/12/2026)
 
-- Passages : lundi, mercredi, vendredi (inchangé), après la Collecte.
-- **Proposition : 3 articles par passage** (2 phares + 1 nouveauté de score ≥ 8), au lieu de 5 petites fiches, parce que chaque page est un vrai travail. À ajuster selon les jetons.
-- Fin de semaine : pas de rédaction le week-end (inchangé).
-- Un article n'est jamais abandonné : il reste « En attente » jusqu'à sa rédaction.
+- **1 article par jour, du lundi au samedi, pas le dimanche** (jamais de rédaction ni de collecte le dimanche).
+- Un seul article par jour permet un vrai travail sur chaque page. Ordre : phare d'abord (voir section 5), puis nouveauté de score ≥ 8 les jours où aucun phare n'est prêt ; une synthèse ou une fiche patient prend la place d'un article quand elle est due.
+- Passages : Furet (collecte) à 6 h 52 et Scribe (rédaction) à 7 h 45, du lundi au samedi. Un article n'est jamais abandonné : il reste « En attente » jusqu'à sa rédaction.
+- Le dimanche : aucun passage.
 
 ## 7. Règles de rigueur
 
@@ -89,7 +89,7 @@ Les pages des catégories « Synthèses thématiques » et « Fiches patients »
 ## 10. Questions à trancher par Matis
 
 1. ~~Les 7 catégories et leurs couleurs~~ : **validées par Matis le 26/12/2026**. Reste : sous-catégories par pathologie, ou des vues suffisent-elles ? (par défaut : des vues.)
-2. 3 articles par passage (2 phares + 1 nouveauté), ou plus, ou moins ?
+2. ~~Rythme~~ : **décidé par Matis le 26/12/2026 : 1 article par jour, sauf le dimanche.**
 3. Faut-il convertir toutes les fiches PDF existantes dans la base, ou seulement celles de score ≥ 8 ?
 4. Les articles de la base doivent-ils aussi apparaître sur le site bdd.kinevestibulaire.fr ? Si oui, avec le même mot de passe que les cours ?
 5. Les phares sont-ils listés par un agent (à partir des cours) ou veux-tu valider une liste d'abord ?
