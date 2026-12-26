@@ -111,7 +111,7 @@ Une fiche patient n'est pas un texte mis en page : c'est une **infographie A4 re
 - **Cours** : déjà automatique. Le site relit l'onglet « Site » du tableau toutes les 5 minutes, sans action de Matis.
 - **Veille** : même principe, **zéro action quotidienne**. Les agents ajoutent une ligne par article ou fiche patient dans un onglet « Site veille » du tableau (titre, catégorie, date, résumé en une phrase, lien Notion, lien du PDF ou de l'image). Le site lit cet onglet comme celui des cours et affiche une page par catégorie (« intercalaires »), avec « Nouveau » pendant 14 jours.
 - **Une seule fois** : Matis publie l'onglet « Site veille » sur le web en CSV, colle le lien dans la page Administration du site et envoie par FileZilla les fichiers modifiés (je les prépare et te dis lesquels remplacer ; le dossier `data/` n'est jamais écrasé).
-- **À décider** : comment les kinés ouvrent les pages Notion (page partagée par lien par Matis, ce que les agents ne font jamais) ou si le site affiche directement le PDF et l'image de la fiche. Par défaut, le site ne montre que le PDF ou l'image, sans partager Notion.
+- **Décidé par Matis le 26/12/2026 : les kinés voient seulement les PDF et les images.** Le site affiche le PDF de chaque article et l'image (PNG) de chaque fiche patient ; **aucune page Notion n'est partagée**, et la colonne « lien Notion » de l'onglet « Site veille » reste interne (jamais affichée). Chaque article a donc un **PDF** produit à partir de la page (couleur de sa catégorie), rangé dans le dossier Drive de la catégorie et lisible par lien sur le site ; les fiches patients ont un PDF A4 et une image PNG.
 
 ## 11. Lancement
 
