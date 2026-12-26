@@ -86,7 +86,7 @@ Une fiche patient n'est pas un texte mis en page : c'est une **infographie A4 re
 
 - **Dans le résumé du matin du Héraut** : une section « Actus de la veille » avec une puce par nouvel article (titre court, catégorie, lien Notion), dans la même section que les actus du DU.
 - **Un seul mail récapitulatif par passage** de la veille, avec la liste par catégorie. Pas de mail par article.
-- **PDF pour le lutin** : sur demande (« PDF de l'article X »), avec la couleur de la catégorie, ou page de garde par catégorie générée en une fois.
+- **PDF de chaque article** (décision du 26/12/2026) : généré à chaque rédaction, à la couleur de la catégorie, rangé sur Drive et affiché sur le site ; il sert aussi pour le lutin imprimé.
 - Les nouvelles pages de la base apparaissent sur le site si Matis le souhaite (voir questions).
 
 ## 9. Agents concernés
@@ -104,7 +104,7 @@ Une fiche patient n'est pas un texte mis en page : c'est une **infographie A4 re
 4. Les articles de la base doivent-ils aussi apparaître sur le site bdd.kinevestibulaire.fr ? Si oui, avec le même mot de passe que les cours ?
 5. Les phares sont-ils listés par un agent (à partir des cours) ou veux-tu valider une liste d'abord ?
 6. Les synthèses thématiques : une par mois, ou dès que le seuil de 4 articles est atteint ?
-7. Souhaites-tu un PDF automatique de chaque page, ou seulement à la demande ?
+7. ~~PDF~~ : **décidé le 26/12/2026 : un PDF par article (obligatoire, c'est ce que voient les kinés sur le site)**, plus une image PNG par fiche patient.
 
 ## 10 bis. Site bdd.kinevestibulaire.fr : mise à jour automatique
 
