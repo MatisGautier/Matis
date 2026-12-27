@@ -215,8 +215,12 @@ function cours(): array
     $f = fopen(FICHIER_CACHE, 'r');
     $entete = fgetcsv($f, 0, ',', '"', '');
     while (($ligne = fgetcsv($f, 0, ',', '"', '')) !== false) {
-        [$ordre, $titre, $statut, $lien, $diapos, $maj, $module, $type] = array_pad($ligne, 8, '');
-        $id = presentation_id($lien);
+        [$ordre, $titre, $statut, $lien, $diapos, $maj, $module, $type, $pdf] = array_pad($ligne, 9, '');
+        // Depuis le 05/11/2026, chaque cours est une page Notion (jamais montrée aux kinés) et un PDF.
+        // Le site affiche le PDF (colonne 9). Ancien format : diaporama Google Slides (colonne 4).
+        $doc = pdf_id($pdf);
+        $diaporama = presentation_id($lien);
+        $id = $doc ?? $diaporama;
         if ($id === null || $titre === '') {
             continue;
         }
@@ -227,13 +231,20 @@ function cours(): array
         $module = preg_match('/^M\d\d$/', trim($module)) ? trim($module) : module_du_numero($ordre);
         $liste[] = [
             'ordre' => trim($ordre), 'titre' => trim($titre), 'statut' => $statut,
-            'presentation' => $id, 'diapos' => trim($diapos), 'maj' => trim($maj),
+            'presentation' => $id, 'forme' => $doc !== null ? 'pdf' : 'diaporama',
+            'diapos' => trim($diapos), 'maj' => trim($maj),
             'module' => $module, 'type' => trim($type),
         ];
     }
     fclose($f);
     usort($liste, fn($a, $b) => (float) str_replace(',', '.', $a['ordre']) <=> (float) str_replace(',', '.', $b['ordre']));
     return $liste;
+}
+
+/** Identifiant du Google Doc d'un PDF de cours (lien d'export ou d'aperçu), sinon null. */
+function pdf_id(string $lien): ?string
+{
+    return preg_match('~/document/d/([A-Za-z0-9_-]{20,})~', $lien, $m) ? $m[1] : null;
 }
 
 function presentation_id(string $lien): ?string

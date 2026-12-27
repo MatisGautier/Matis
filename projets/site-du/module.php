@@ -21,7 +21,7 @@ require __DIR__ . '/inc/entete.php';
       <span class="titre"><?= h($c['titre']) ?></span>
       <span class="infos">
         <?php if ($c['statut'] !== 'Validé'): ?><span class="pastille">En relecture</span><?php endif; ?>
-        <?php if ($c['diapos']): ?><?= h($c['diapos']) ?> diapos<?php endif; ?>
+        <?php if ($c['diapos']): ?><?= h($c['diapos']) ?> <?= $c['forme'] === 'pdf' ? 'blocs' : 'diapos' ?><?php endif; ?>
         <?php if ($c['maj']): ?> · mis à jour le <?= h($c['maj']) ?><?php endif; ?>
       </span>
     </a>

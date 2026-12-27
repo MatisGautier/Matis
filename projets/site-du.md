@@ -32,3 +32,7 @@ Matis met lui-même les fichiers en ligne avec FileZilla.
 - Les cours se mettent à jour tout seuls, via l'onglet `Site` et Google Slides : aucun envoi de fichier n'est nécessaire.
 - Si le code du site doit changer, Mage modifie `projets/site-du/` et envoie à Matis un message qui précise les fichiers à remplacer, avec le zip.
 - Ne jamais écraser le dossier `data/` du serveur : il contient les comptes et les réglages.
+
+## Adaptation aux cours PDF (27/12/2026)
+
+Le site lisait un lien Google Slides par cours, alors que les cours sont des pages Notion depuis le 05/11/2026 : seuls les très anciens cours s'affichaient. Le site affiche désormais le PDF du cours (9e colonne de l'onglet `Site`, formule `QUERY` étendue à la colonne O). Décision de Matis (26/12/2026) : les kinés voient seulement des PDF et des images, jamais Notion. À faire une seule fois : partager les dossiers Drive des modules (qui contiennent les Google Docs « PDF du cours ») en lecture par lien, puis envoyer par FileZilla `inc/app.php`, `cours.php`, `module.php`, `index.php` et `assets/style.css` sans toucher à `data/`.

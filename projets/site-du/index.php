@@ -8,7 +8,7 @@ require __DIR__ . '/inc/entete.php';
 ?>
 <section class="intro">
   <h1>Bonjour <?= h($u['nom'] ?: $u['id']) ?></h1>
-  <p>Les cours du DU, module par module. Chaque cours est un diaporama sourcé, mis à jour au fil de la littérature scientifique : ce que vous voyez ici est toujours la dernière version.</p>
+  <p>Les cours du DU, module par module. Chaque cours est un document sourcé (PDF), mis à jour au fil de la littérature scientifique : ce que vous voyez ici est toujours la dernière version.</p>
   <p class="discret"><?= $total ?> cours en ligne.</p>
 </section>
 <section class="grille-modules">

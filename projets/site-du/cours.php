@@ -26,8 +26,18 @@ require __DIR__ . '/inc/entete.php';
 <h1><?= h($c['titre']) ?></h1>
 <p class="infos">
   <?php if ($c['statut'] !== 'Validé'): ?><span class="pastille">En relecture</span><?php endif; ?>
-  Cours <?= h($c['ordre']) ?><?php if ($c['diapos']): ?> · <?= h($c['diapos']) ?> diapos<?php endif; ?><?php if ($c['maj']): ?> · mis à jour le <?= h($c['maj']) ?><?php endif; ?>
+  Cours <?= h($c['ordre']) ?><?php if ($c['diapos']): ?> · <?= h($c['diapos']) ?> <?= $c['forme'] === 'pdf' ? 'blocs' : 'diapos' ?><?php endif; ?><?php if ($c['maj']): ?> · mis à jour le <?= h($c['maj']) ?><?php endif; ?>
 </p>
+<?php if ($c['forme'] === 'pdf'): ?>
+<div class="diaporama pdf">
+  <iframe src="https://docs.google.com/document/d/<?= $id ?>/preview"
+          title="<?= h($c['titre']) ?>" allowfullscreen loading="lazy"></iframe>
+</div>
+<p class="actions">
+  <a class="bouton" href="https://docs.google.com/document/d/<?= $id ?>/export?format=pdf" target="_blank" rel="noopener">Télécharger le PDF</a>
+  <a class="bouton secondaire" href="https://docs.google.com/document/d/<?= $id ?>/preview" target="_blank" rel="noopener">Plein écran</a>
+</p>
+<?php else: ?>
 <div class="diaporama">
   <iframe src="https://docs.google.com/presentation/d/<?= $id ?>/embed?start=false&amp;loop=false&amp;delayms=60000"
           title="<?= h($c['titre']) ?>" allowfullscreen loading="lazy"></iframe>
@@ -36,4 +46,5 @@ require __DIR__ . '/inc/entete.php';
   <a class="bouton" href="https://docs.google.com/presentation/d/<?= $id ?>/present" target="_blank" rel="noopener">Plein écran</a>
   <a class="bouton secondaire" href="https://docs.google.com/presentation/d/<?= $id ?>/export/pdf" target="_blank" rel="noopener">Télécharger en PDF</a>
 </p>
+<?php endif; ?>
 <?php require __DIR__ . '/inc/pied.php';

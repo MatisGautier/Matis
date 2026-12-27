@@ -17,6 +17,14 @@ toujours à jour. Accès réservé aux kinés invités, avec identifiant et mot 
 - Les diaporamas doivent être partagés « Tous les utilisateurs disposant du lien : lecteur »
   (partage du dossier Drive du DU). Le dossier des notes DIU de Matis n'hérite pas des partages.
 
+## Format PDF (depuis le 27/12/2026)
+
+Depuis le 05/11/2026 les cours sont des pages Notion (jamais montrées aux kinés) avec un PDF (Google Doc « PDF du cours », colonne O de `Diaporamas`).
+- L'onglet `Site` a une 9e colonne « PDF du cours ». Le site affiche le PDF en aperçu et propose « Télécharger le PDF » (lien d'export Google).
+- Un cours sans PDF n'apparaît pas ; l'ancien format (diaporama Google Slides, colonne 4) reste géré pour les très anciens cours.
+- **Prérequis** : les Google Docs des PDF doivent être partagés « Tous les utilisateurs disposant du lien : lecteur » (partage du dossier Drive de chaque module, fait par Matis, jamais par un agent). Sans cela, le kiné voit « Vous avez besoin d'un accès ».
+- Fichiers modifiés : `inc/app.php`, `cours.php`, `module.php`, `index.php`, `assets/style.css`.
+
 ## Fichiers
 
 | Fichier | Rôle |
