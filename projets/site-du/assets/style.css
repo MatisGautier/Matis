@@ -72,7 +72,7 @@ button.lien.danger { color: var(--erreur); }
 .carte-formulaire.large { max-width: none; margin: 0; }
 label { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
 label.case { display: flex; gap: 8px; align-items: center; font-weight: 400; }
-input:not([type=checkbox]) { width: 100%; padding: 10px 12px; border: 1px solid var(--bord); border-radius: 8px;
+input:not([type=checkbox]):not([type=radio]) { width: 100%; padding: 10px 12px; border: 1px solid var(--bord); border-radius: 8px;
   background: var(--fond); color: var(--texte); font: inherit; }
 .ligne-formulaire { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin-top: 12px; }
 .ligne-formulaire label { flex: 1 1 200px; }
@@ -108,3 +108,28 @@ input:not([type=checkbox]) { width: 100%; padding: 10px 12px; border: 1px solid 
 .explication { background: var(--accent-clair); border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
 .verdict { font-weight: 700; font-size: .85rem; margin-left: 8px; }
 .score { font-size: 1.4rem; }
+
+/* Écrans de toutes tailles (téléphone, tablette, ordinateur) : champs, QCM et tableaux */
+select { width: 100%; max-width: 100%; padding: 10px 12px; border: 1px solid var(--bord); border-radius: 8px;
+  background: var(--fond); color: var(--texte); font: inherit; }
+fieldset.question { min-width: 0; margin-inline: 0; }
+.question { overflow-wrap: anywhere; }
+.choix { display: flex; gap: 8px; align-items: flex-start; padding: 10px 8px; min-height: 44px; }
+.choix input[type=radio] { flex: none; width: 1.25em; height: 1.25em; margin-top: .15em; accent-color: var(--accent); }
+.bouton, button.lien { min-height: 44px; }
+button.lien { min-height: 0; }
+.tableau { display: block; overflow-x: auto; }
+@media (max-width: 640px) {
+  main { padding: 16px 12px 40px; }
+  h1 { font-size: 1.35rem; }
+  .carte-formulaire { padding: 16px; }
+  .diaporama.pdf { height: 75vh; min-height: 420px; }
+  .actions .bouton { flex: 1 1 100%; text-align: center; }
+  .score { font-size: 1.2rem; }
+}
+
+fieldset.question legend { float: left; width: 100%; padding: 0; margin: 0 0 8px; }
+fieldset.question legend + * { clear: both; }
+.choix .lettre { flex: none; }
+.choix .texte { flex: 1 1 auto; min-width: 0; }
+.choix { font-weight: 400; font-size: 1rem; }

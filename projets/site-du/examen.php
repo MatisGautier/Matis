@@ -87,7 +87,7 @@ require __DIR__ . '/inc/entete.php';
     <fieldset class="question">
       <legend><span class="num"><?= $k + 1 ?>.</span> <?= h($q['enonce']) ?></legend>
       <?php foreach ($t['ordre'] as $pos => $orig): ?>
-      <label class="choix"><input type="radio" name="r[<?= $k ?>]" value="<?= $pos ?>"> <span class="lettre"><?= LETTRES[$pos] ?>.</span> <?= h($q['props'][$orig]) ?></label>
+      <label class="choix"><input type="radio" name="r[<?= $k ?>]" value="<?= $pos ?>"> <span class="lettre"><?= LETTRES[$pos] ?>.</span><span class="texte"><?= h($q['props'][$orig]) ?></span></label>
       <?php endforeach; ?>
     </fieldset>
     <?php endforeach; ?>
