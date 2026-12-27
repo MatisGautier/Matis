@@ -92,3 +92,19 @@ input:not([type=checkbox]) { width: 100%; padding: 10px 12px; border: 1px solid 
 
 /* Cours au format PDF (Google Doc en aperçu) : page portrait, pas de ratio 16/9 */
 .diaporama.pdf { aspect-ratio: auto; height: 85vh; min-height: 520px; background: #fff; border: 1px solid #d8dde6; }
+
+/* Examen tiré au hasard */
+.question { background: var(--surface); border: 1px solid var(--bord); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.question legend, .question .enonce { font-weight: 600; padding: 0 4px; }
+.question .num { color: var(--accent); }
+.choix { display: block; padding: 6px 4px; cursor: pointer; border-radius: 6px; }
+.choix:hover { background: var(--accent-clair); }
+.choix .lettre { font-weight: 700; color: var(--discret); margin-right: 4px; }
+.question.juste { border-left: 4px solid var(--succes); }
+.question.fausse { border-left: 4px solid var(--erreur); }
+.propositions { margin: 8px 0 8px 1.4em; padding: 0; }
+.propositions li.bonne { color: var(--succes); font-weight: 700; }
+.propositions li.choisie { color: var(--erreur); text-decoration: line-through; }
+.explication { background: var(--accent-clair); border-radius: 6px; padding: 8px 10px; margin: 8px 0; }
+.verdict { font-weight: 700; font-size: .85rem; margin-left: 8px; }
+.score { font-size: 1.4rem; }

@@ -36,3 +36,7 @@ Matis met lui-même les fichiers en ligne avec FileZilla.
 ## Adaptation aux cours PDF (27/12/2026)
 
 Le site lisait un lien Google Slides par cours, alors que les cours sont des pages Notion depuis le 05/11/2026 : seuls les très anciens cours s'affichaient. Le site affiche désormais le PDF du cours (9e colonne de l'onglet `Site`, formule `QUERY` étendue à la colonne O). Décision de Matis (26/12/2026) : les kinés voient seulement des PDF et des images, jamais Notion. À faire une seule fois : partager les dossiers Drive des modules (qui contiennent les Google Docs « PDF du cours ») en lecture par lien, puis envoyer par FileZilla `inc/app.php`, `cours.php`, `module.php`, `index.php` et `assets/style.css` sans toucher à `data/`.
+
+## Examen tiré au hasard (27/12/2026)
+
+Demande de Matis : un examen final qui change à chaque fois, pour ne pas s'habituer aux questions. Réalisé : page `examen.php` alimentée par la banque de QCM (onglet `Banque QCM`, remplie par l'agent « Audit QCM » à partir des « Testez-vous » des cours ; onglet `Examen site` pour le CSV publié). À faire une seule fois par Matis : publier l'onglet « Examen site » en CSV, coller le lien dans Administration, envoyer les fichiers par FileZilla.

@@ -51,9 +51,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($csv !== '' && !preg_match('~^https://docs\.google\.com/spreadsheets/d/e/[A-Za-z0-9_-]+/pub\?~', $csv)) {
             $erreur = 'Le lien doit être celui de « Publier sur le Web » au format CSV (https://docs.google.com/spreadsheets/d/e/…/pub?…output=csv).';
         } else {
-            ecrire_json(FICHIER_REGLAGES, ['csv' => $csv, 'afficher_en_relecture' => !empty($_POST['afficher_en_relecture'])]);
-            @unlink(FICHIER_CACHE);
-            $message = 'Réglages enregistrés. ' . count(cours()) . ' cours trouvés.';
+            $csv_qcm = trim((string) ($_POST['csv_qcm'] ?? ''));
+            if ($csv_qcm !== '' && !preg_match('~^https://docs\.google\.com/spreadsheets/d/e/[A-Za-z0-9_-]+/pub\?~', $csv_qcm)) {
+                $erreur = 'Le lien de la banque de questions doit aussi être un lien « Publier sur le Web » au format CSV.';
+            } else {
+                ecrire_json(FICHIER_REGLAGES, ['csv' => $csv, 'afficher_en_relecture' => !empty($_POST['afficher_en_relecture']),
+                    'csv_qcm' => $csv_qcm, 'qcm_statuts' => ($_POST['qcm_statuts'] ?? 'valides') === 'tous' ? 'tous' : 'valides']);
+                @unlink(FICHIER_CACHE);
+                @unlink(DOSSIER_DATA . '/qcm.csv');
+                $message = 'Réglages enregistrés. ' . count(cours()) . ' cours trouvés.';
+            }
         }
     }
 }
@@ -109,6 +116,10 @@ require __DIR__ . '/inc/entete.php';
   <label>Lien CSV de l'onglet « Site » (Fichier › Partager › Publier sur le Web)
     <input name="csv" value="<?= h($r['csv'] ?? '') ?>" placeholder="https://docs.google.com/spreadsheets/d/e/…/pub?gid=…&amp;single=true&amp;output=csv"></label>
   <label class="case"><input type="checkbox" name="afficher_en_relecture" value="1"<?= !empty($r['afficher_en_relecture']) ? ' checked' : '' ?>> Afficher aussi les cours en relecture (sinon seulement les cours « Validé »)</label>
+  <label>Lien CSV de l'onglet « Examen site » (banque de questions de l'examen)
+    <input name="csv_qcm" value="<?= h($r['csv_qcm'] ?? '') ?>" placeholder="https://docs.google.com/spreadsheets/d/e/…/pub?gid=…&amp;single=true&amp;output=csv"></label>
+  <label class="case"><input type="radio" name="qcm_statuts" value="valides"<?= ($r['qcm_statuts'] ?? 'valides') !== 'tous' ? ' checked' : '' ?>> Examen : seulement les questions « Validé »</label>
+  <label class="case"><input type="radio" name="qcm_statuts" value="tous"<?= ($r['qcm_statuts'] ?? '') === 'tous' ? ' checked' : '' ?>> Examen : aussi les questions « À valider » (pour tester)</label>
   <button class="bouton">Enregistrer</button>
   <p class="discret"><?= count(cours()) ?> cours affichés actuellement. La liste se met à jour toute seule toutes les 5 minutes.</p>
 </form>

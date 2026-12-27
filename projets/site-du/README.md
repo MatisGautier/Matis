@@ -25,6 +25,14 @@ Depuis le 05/11/2026 les cours sont des pages Notion (jamais montrées aux kiné
 - **Prérequis** : les Google Docs des PDF doivent être partagés « Tous les utilisateurs disposant du lien : lecteur » (partage du dossier Drive de chaque module, fait par Matis, jamais par un agent). Sans cela, le kiné voit « Vous avez besoin d'un accès ».
 - Fichiers modifiés : `inc/app.php`, `cours.php`, `module.php`, `index.php`, `assets/style.css`.
 
+## Examen tiré au hasard (depuis le 27/12/2026)
+
+Page `examen.php` : chaque kiné choisit un nombre de questions (10, 20 ou 40), un module et un niveau ; le serveur tire les questions au hasard dans la banque, **en priorité celles que ce kiné n'a pas encore vues**, et mélange l'ordre des propositions. Les bonnes réponses ne sont jamais envoyées au navigateur avant la correction ; un examen ne se corrige qu'une fois. La correction affiche le score, le score par module, l'explication et la source de chaque question, et le cours à relire.
+- **Source** : onglet `Examen site` du tableau (formule `QUERY` sur `Banque QCM`, 13 colonnes), publié sur le Web en CSV ; son lien se colle dans la page Administration (champ « Examen »).
+- **Statut** : par défaut, seules les questions « Validé » sont tirées ; l'administrateur peut aussi inclure les questions « À valider » pour tester.
+- **Historique des questions vues** : `data/qcm_vus.json` (identifiant du kiné et liste d'identifiants de questions), jamais versionné.
+- Fichiers : `examen.php`, `inc/qcm.php`, `admin.php`, `inc/entete.php`, `assets/style.css`.
+
 ## Fichiers
 
 | Fichier | Rôle |

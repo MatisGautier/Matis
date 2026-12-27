@@ -11,7 +11,7 @@ $module_actif = $module_actif ?? null;
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title><?= h($titre_page) ?> · DU de rééducation vestibulaire</title>
-<link rel="stylesheet" href="assets/style.css?v=1">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 <header class="bandeau">
@@ -19,6 +19,7 @@ $module_actif = $module_actif ?? null;
   <?php if ($u): ?>
   <nav class="compte">
     <span class="qui"><?= h($u['nom'] ?: $u['id']) ?></span>
+    <a href="examen.php">Examen</a>
     <?php if (!empty($u['admin'])): ?><a href="admin.php">Administration</a><?php endif; ?>
     <a href="mot-de-passe.php">Mot de passe</a>
     <a href="deconnexion.php">Se déconnecter</a>

@@ -31,7 +31,7 @@ Propriétés : Titre, Catégorie (les 7 ci-dessus), Pathologie, Date de publicat
 
 Vues : une par catégorie (comme les intercalaires), « Articles phares », « Cette semaine », « À relire », « Par pathologie » et « Par cours ».
 
-## 4. Structure d'une page article (un vrai article, 60 à 90 blocs)
+## 4. Structure d'une page article (un vrai article, 120 à 180 blocs ; profondeur demandée par Matis le 27/12/2026 après la page d'essai HINTS)
 
 1. **Carte d'identité** : titre, auteurs, revue, année, DOI et PMID (vérifiés), type d'étude, catégorie, niveau de preuve, score, cours liés. **Mention « Lu en intégralité » ou « Résumé seul »** (voir règle 7).
 2. **Pourquoi cet article compte** (3 lignes) et **ce qu'il faut retenir** (3 à 5 puces).
@@ -44,6 +44,8 @@ Vues : une par catégorie (comme les intercalaires), « Articles phares », « C
 9. **Liens avec les cours** : numéros et titres des cours du DU concernés.
 10. **Vocabulaire** (abréviations développées) et **Testez-vous** (3 questions avec corrigé sourcé).
 11. **Historique** : date de création, de mise à jour, de correction.
+
+**Ajouts demandés après la page d'essai** (la première version était trop courte) : résumé structuré (IMRAD), contexte détaillé avec les chiffres de l'article, méthode complète en sous-parties (cadre, recrutement, examen, imagerie, références, statistiques), tableau du déroulement des patients, résultats en plusieurs tableaux (signes, performance, sous-groupes), autres constats utiles, qualité et biais en tableau, discussion des auteurs, situations fictives pour s'exercer, 8 à 10 QCM à 4 propositions avec corrigé sourcé (ces QCM alimentent la banque de l'examen du site). Modèle : la page HINTS (Kattah 2009).
 
 Les pages des catégories « Synthèses thématiques » et « Fiches patients » ont leur propre trame : une synthèse relie 4 à 8 articles et conclut sur la pratique ; une fiche patient tient sur une page, en langage simple, avec les signes d'alerte.
 
