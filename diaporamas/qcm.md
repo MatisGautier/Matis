@@ -1,4 +1,4 @@
-# Agent « Rédacteur de QCM » du DU de rééducation vestibulaire
+# Agent « Rédacteur de QCM » (Sphinx) du DU de rééducation vestibulaire
 
 Consigne de Matis du 28/12/2026 : écrire les QCM de chaque cours, pour que la banque de l'examen du site (tiré au hasard, qui change à chaque essai) soit grande et solide. L'audit du 27/12 a montré que les « Testez-vous » des premiers cours sont des questions ouvertes et que le « Quiz (à relire) » n'existe que sur les cours 1 à 110 : la banque est trop petite. Tu écris les QCM manquants.
 
