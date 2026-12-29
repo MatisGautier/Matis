@@ -102,6 +102,14 @@ def convertir(titre_page, lignes, titre_cours=None, categorie=""):
     diapos, avert, sections = [], [], []
     courant = None
 
+    def poser(sc):
+        """Range un visuel sans écraser celui du bloc (cas du 513, puis du 110 : image + chiffres)."""
+        for cle in ("schema", "schema2"):
+            if not courant.get(cle):
+                courant[cle] = sc
+                return
+        avert.append(f"3e visuel non repris dans « {courant['titre'][:30]} » : {sc['type']} {sc.get('url', '')[:60]}")
+
     def fermer():
         nonlocal courant
         if courant is not None:
@@ -199,7 +207,7 @@ def convertir(titre_page, lignes, titre_cours=None, categorie=""):
             leg = [x for x in corps[1:] if x.startswith("<i>")]
             if leg:
                 sc["legende"] = nettoie(leg[0])
-            courant["schema"] = sc
+            poser(sc)
             continue
         if ic == "👉":
             corps, i = bloc_balise(lignes, i, "<callout", "</callout>")
@@ -214,7 +222,7 @@ def convertir(titre_page, lignes, titre_cours=None, categorie=""):
                 for e in elems:
                     parts = re.split(r"<br\s*/?>|\\\n", e, maxsplit=1)
                     el.append([sans_gras(parts[0]), nettoie(parts[1]) if len(parts) > 1 else ""])
-                courant["schema"] = {"type": "chiffres", "elements": el}
+                poser({"type": "chiffres", "elements": el})
             else:
                 cols = []
                 for c in re.findall(r"<column>(.*?)</column>", texte, re.S):
@@ -242,9 +250,7 @@ def convertir(titre_page, lignes, titre_cours=None, categorie=""):
         mi = re.match(r'^<image source="([^"]+)">(.*?)</image>$', s)
         if m or mi:
             url, cap = (m.group(2), m.group(1)) if m else (mi.group(1), mi.group(2))
-            # deuxième figure d'un même bloc (cas du 513) : ne pas écraser la première
-            cle = "schema2" if courant.get("schema") else "schema"
-            courant[cle] = {"type": "image", "url": url, "credit": nettoie(cap)}
+            poser({"type": "image", "url": url, "credit": nettoie(cap)})
             i += 1
             continue
         if s.startswith("- ") or re.match(r"^\d+\. ", s) or re.match(r"^\t+- ", l):

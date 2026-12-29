@@ -30,6 +30,8 @@ Lis `Diaporamas!A:N` et prends **une** ligne, dans cet ordre de priorité :
 
 **Rythme voulu par Matis : celui du « Rythme d'essai » ci-dessus (3 cours par jour, 1 par passage ; 4 par jour les 05 et 06/12/2026) — harmonisé par Mage le 04/12/2026.** Les priorités 1 à 3 passent avant, mais **ne doivent pas t'empêcher de rédiger le cours du passage** : traite une correction courte, puis prends quand même une nouvelle ligne `À rédiger`. Un seul nouveau cours par passage.
 
+**Mises à jour en cours (note de Mage du 29/12/2026)** : reste à 2 mises à jour courtes par passage, dans l'ordre du chef ; Mage a demandé à Matis s'il veut augmenter ce nombre, ne change rien avant sa réponse. `scripts/notion_vers_plan.py` ne perd plus la figure d'un bloc qui a aussi des chiffres clés ou un schéma en étapes (deux visuels par bloc : `schema` et `schema2`) ; un troisième visuel n'est pas repris, mais il est signalé par un avertissement : lis-les.
+
 **Ordre des lignes `À mettre à jour` (note de Mage du 28/12/2026, réponse au chef de projet)** : d'abord celles dont la cellule E commence par « À traiter en premier (sécurité) », puis dans l'ordre donné par le chef en E, sinon par numéro. Tu peux traiter 2 mises à jour courtes dans le même passage si chacune est terminée (page, plan, onglet) avant la suivante, comme pour 521 et 704 le 28/12.
 
 **Corrections en retard (règle de Mage du 11/11/2026)** : s'il y a **2 lignes `À corriger` ou plus**, le passage de **4 h** est consacré aux corrections : traite les 2 plus anciennes en entier (visuels, figures PMC, plan JSON régénéré depuis la page et enregistré sur Drive), sans nouveau cours. Le passage de 18 h rédige le nouveau cours comme d'habitude.
